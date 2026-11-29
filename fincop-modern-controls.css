@@ -1,0 +1,27 @@
+/* FINCOP universal control refinement — preserves existing event handlers */
+:root{--fc-green:#08764d;--fc-dark:#174734;--fc-pale:#eaf6ef;--fc-border:#dce9e1}
+body .fc-search-shell{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--fc-border);border-radius:12px;background:#f7faf8;padding:0 12px;min-height:44px;transition:border-color .2s,box-shadow .2s,background .2s;max-width:100%;box-sizing:border-box}
+body .fc-search-shell:focus-within{border-color:#21a26a;background:white;box-shadow:0 0 0 3px rgba(23,142,83,.12)}
+body .fc-search-shell>input{border:0!important;background:transparent!important;box-shadow:none!important;outline:0!important;min-width:0;width:100%;padding:10px 0!important;min-height:unset!important}
+.fc-search-shell .fc-search-icon{display:flex;align-items:center;color:#54806a;flex:none}
+.fc-search-shell .fc-search-icon svg{width:18px;height:18px}
+.fc-clear-search{display:none;align-items:center;justify-content:center;width:25px;height:25px;padding:0!important;min-height:0!important;border:0!important;border-radius:7px!important;background:#e4efe8!important;color:#386b50!important;flex:none;cursor:pointer}
+.fc-search-shell.fc-has-text .fc-clear-search{display:flex}
+body button:not(.fc-clear-search):not(.modal-close):not([aria-label*="Close"]),body select{transition:background-color .2s,border-color .2s,box-shadow .2s,transform .2s}
+body button:not(.fc-clear-search):not(.modal-close):not([aria-label*="Close"]):hover{filter:brightness(.97);transform:translateY(-1px)}
+body button:focus-visible,body select:focus-visible,body input:focus-visible,body textarea:focus-visible{outline:2px solid #269967;outline-offset:2px}
+body button:active{transform:translateY(0)!important}
+body button.secondary,body .fp-tools button,body .fc-export-trigger{border-radius:11px!important;min-height:42px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600}
+body .fc-export-trigger{background:var(--fc-green)!important;color:#fff!important;border:1px solid var(--fc-green)!important;padding:10px 17px!important;cursor:pointer}
+body .fc-export-trigger svg{width:17px;height:17px}
+.fc-export-wrap{display:inline-flex;position:relative;align-items:center}
+.fc-export-menu{position:absolute;right:0;top:calc(100% + 8px);z-index:80;min-width:185px;border:1px solid var(--fc-border);border-radius:13px;background:#fff;box-shadow:0 15px 36px rgba(17,68,45,.14);padding:8px;display:none}
+.fc-export-menu.fc-open{display:block}
+.fc-export-menu button{display:flex!important;width:100%;align-items:center;gap:9px;justify-content:flex-start!important;border:0!important;background:transparent!important;color:#285441!important;padding:11px!important;text-align:left;cursor:pointer;border-radius:8px!important}
+.fc-export-menu button:hover{background:#eaf6ef!important}
+body input:not([type=checkbox]):not([type=radio]):not(.fc-search-shell input),body select,body textarea{border-radius:11px}
+body select{cursor:pointer}
+/* No header separator on financial ratio analysis popups */
+body .ratio-modal .modal-header,body .ratio-details-modal .modal-header,body .ratio-analysis-modal .modal-header,body [id*="ratioModal"] .modal-header,body [id*="RatioModal"] .modal-header{border-bottom:0!important;box-shadow:none!important}
+@media(max-width:650px){body .fc-search-shell{width:100%;flex:1 1 180px}.fc-export-wrap{flex:none}.fc-export-menu{right:0}}
+@media(prefers-reduced-motion:reduce){body button,body .fc-search-shell{transition:none!important}}

@@ -1,0 +1,49 @@
+/* Financial Workspace only: robust centering for View, Edit, Delete. */
+.fp-workspace .fp-actions-cell { white-space: nowrap; text-align: center; }
+.fp-workspace .fp-actions-cell .fp-icon-btn {
+  appearance: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  vertical-align: middle !important;
+  box-sizing: border-box !important;
+  width: 40px !important;
+  height: 40px !important;
+  min-width: 40px !important;
+  min-height: 40px !important;
+  max-width: 40px !important;
+  max-height: 40px !important;
+  padding: 0 !important;
+  margin: 0 4px !important;
+  line-height: 1 !important;
+  text-indent: 0 !important;
+  border: 0 !important;
+  border-radius: 10px !important;
+  flex: none !important;
+  position: relative !important;
+  transform: none;
+}
+.fp-workspace .fp-actions-cell .fp-icon-btn svg {
+  display: block !important;
+  position: static !important;
+  width: 20px !important;
+  height: 20px !important;
+  min-width: 20px !important;
+  min-height: 20px !important;
+  max-width: 20px !important;
+  max-height: 20px !important;
+  flex: 0 0 20px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  inset: auto !important;
+  transform: none !important;
+  vertical-align: middle !important;
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+}
+.fp-workspace .fp-actions-cell .fp-view { background: #e0f3e7 !important; color: #15803d !important; }
+.fp-workspace .fp-actions-cell .fp-edit { background: #e3eeff !important; color: #2563eb !important; }
+.fp-workspace .fp-actions-cell .fp-delete { background: #ffe5e5 !important; color: #dc2626 !important; }
+.fp-workspace .fp-actions-cell .fp-icon-btn:hover { filter: brightness(.96); }
+.fp-workspace .fp-actions-cell .fp-icon-btn:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }

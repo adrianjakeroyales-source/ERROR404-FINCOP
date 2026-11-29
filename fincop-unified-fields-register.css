@@ -1,0 +1,33 @@
+/* FINCOP unified search and select controls */
+:root{--fincop-field-green:#087348;--fincop-field-glow:rgba(8,115,72,.15)}
+html body input:is([type="search"],[type="text"], [type="email"], [type="password"]),html body select,html body textarea{accent-color:var(--fincop-field-green);transition:border-color .18s ease,box-shadow .18s ease,background-color .18s ease}
+html body input:is([type="search"],[type="text"], [type="email"], [type="password"]):focus,html body select:focus,html body textarea:focus,html body input:not([type]):focus{border-color:var(--fincop-field-green)!important;outline:2px solid transparent!important;box-shadow:0 0 0 3px var(--fincop-field-glow)!important;background-color:#fff!important}
+html body input::placeholder,html body textarea::placeholder{color:#7a8c82}
+html body select{color:#264d3b;cursor:pointer}
+html body select option:checked{background:#e8f5ed;color:#075f3d}
+html body .topbar input:focus,html body header input:focus{border-color:var(--fincop-field-green)!important;box-shadow:0 0 0 3px var(--fincop-field-glow)!important}
+/* Login registration dialog */
+.fincop-register-link{margin:18px 0 0;text-align:center;font-size:14px;color:#637a6d}
+.fincop-register-link button{background:none!important;border:0!important;box-shadow:none!important;color:#087348!important;font:inherit;font-weight:700;cursor:pointer;padding:4px 6px;width:auto!important;display:inline!important}
+.fincop-register-link button:hover{text-decoration:underline}
+.fincop-register-backdrop{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(13,35,25,.35);backdrop-filter:blur(6px)}
+.fincop-register-backdrop.is-open{display:flex}
+.fincop-register-dialog{position:relative;width:min(100%,520px);max-height:calc(100vh - 40px);overflow-y:auto;background:white;border-radius:22px;padding:28px;box-shadow:0 24px 80px rgba(7,49,28,.22)}
+.fincop-register-heading{display:flex;align-items:center;gap:12px;margin-bottom:22px;padding-right:36px}
+.fincop-register-symbol{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:#e8f5ed;color:#087348;flex:none}
+.fincop-register-symbol svg{width:25px;height:25px}
+.fincop-register-heading h2{margin:0;font-size:23px;color:#183f2b}
+.fincop-register-heading p{margin:3px 0 0;color:#6c8275;font-size:13px}
+.fincop-register-close{position:absolute;right:22px;top:22px;width:36px!important;height:36px!important;display:grid!important;place-items:center;border:0;border-radius:10px;background:#eef5f0!important;color:#355844!important;padding:0!important;cursor:pointer;font-size:22px;line-height:1}
+.fincop-register-form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fincop-register-field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.fincop-register-field.full{grid-column:1/-1}
+.fincop-register-field label{font-size:13px;font-weight:600;color:#284b38}
+.fincop-register-field input{box-sizing:border-box;width:100%;height:43px;border:1px solid #d9e5dd;border-radius:11px;background:#fff;padding:0 13px;font:inherit;font-size:14px}
+.fincop-register-note{grid-column:1/-1;margin:0;background:#f0f8f2;color:#486d56;padding:12px;border-radius:11px;font-size:12px;line-height:1.55}
+.fincop-register-status{grid-column:1/-1;font-size:13px;min-height:0;color:#a72c2c}
+.fincop-register-actions{grid-column:1/-1;display:flex;justify-content:flex-end;gap:10px}
+.fincop-register-actions button{width:auto!important;min-height:42px!important;padding:0 18px!important;border-radius:11px!important;font-weight:650!important;cursor:pointer}
+.fincop-register-cancel{background:#f0f4f1!important;color:#345241!important;border:1px solid #e1e9e3!important}
+.fincop-register-submit{background:#087348!important;color:white!important;border:1px solid #087348!important}
+@media(max-width:520px){.fincop-register-dialog{padding:20px}.fincop-register-form{grid-template-columns:1fr}}

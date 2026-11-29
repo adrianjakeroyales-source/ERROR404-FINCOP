@@ -1,0 +1,1 @@
+Fixed all six existing report Export buttons. Explicit 16x16 inline SVG icon, centered with 12px label. Both buttons remain 132x44 px. Existing onclick handlers retained. No new sections added. Other financial data integration is unchanged.

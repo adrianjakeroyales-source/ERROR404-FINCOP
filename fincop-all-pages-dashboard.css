@@ -1,0 +1,13 @@
+/* Consistent dashboard-derived presentation for every FINCOP workspace. */
+:root{--fincop-page-green:#193b2d;--fincop-page-muted:#64766c}
+.main .topbar .institution-title strong{font-weight:750;letter-spacing:-.02em;color:var(--fincop-page-green)}
+.main .content .fincop-purpose-heading{margin-bottom:28px;max-width:100%;}
+.main .content .fincop-purpose-heading h1{font-size:clamp(1.65rem,2.5vw,2.15rem);line-height:1.2;font-weight:750;letter-spacing:-.035em;color:var(--fincop-page-green);margin:0 0 9px}
+.main .content .fincop-purpose-heading .muted{font-size:.95rem;line-height:1.6;color:var(--fincop-page-muted);margin:0}
+.main .content .fincop-purpose-heading.fp-hero{display:block;padding:0;background:transparent;border:0;box-shadow:none}
+.main .content .fincop-purpose-heading.fp-hero>div{width:100%}
+.main .content .fincop-purpose-heading.fp-hero .eyebrow{margin-bottom:12px}
+@media(max-width:760px){.main .content .fincop-purpose-heading h1{font-size:1.65rem}.main .topbar .institution-title strong{font-size:.92rem}}
+
+/* Keep long cooperative names readable within the shared header. */
+.main .topbar .institution-title strong{overflow-wrap:anywhere;}

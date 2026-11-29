@@ -1,0 +1,19 @@
+/* FINCOP review action experience */
+.fincop-review-btn{display:inline-flex!important;align-items:center;justify-content:center;gap:8px;padding:9px 15px!important;border:1px solid #b6dfc5!important;border-radius:11px!important;background:#eaf7ee!important;color:#137543!important;font-weight:700!important;box-shadow:0 2px 6px #14532d12;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s}.fincop-review-btn:hover{background:#d8f1e1!important;transform:translateY(-2px);box-shadow:0 6px 16px #14532d24}.fincop-review-btn:focus-visible{outline:3px solid #86efac;outline-offset:2px}.fincop-review-btn svg{width:16px;height:16px}.fincop-review-overlay{position:fixed;inset:0;background:#10251e78;backdrop-filter:blur(6px);z-index:99999;display:grid;place-items:center;padding:18px}.fincop-review-dialog{width:min(100%,490px);background:#fff;border-radius:22px;padding:26px;box-shadow:0 24px 70px #09241e35;animation:fincopReviewIn .2s ease}.fincop-review-head{display:flex;gap:14px;align-items:flex-start}.fincop-review-icon{width:44px;height:44px;display:grid;place-items:center;background:#e5f5e9;border-radius:13px;color:#16804c;font-size:23px}.fincop-review-title{font-size:21px;font-weight:750;color:#153e2a;margin:0}.fincop-review-subtitle{color:#64748b;font-size:13px;margin:5px 0 0}.fincop-review-close{margin-left:auto;border:0;background:#f1f5f3;border-radius:9px;width:32px;height:32px;cursor:pointer;font-size:21px}.fincop-review-info{background:#f7faf8;border:1px solid #e4eee8;border-radius:14px;padding:15px;margin:22px 0;display:grid;gap:11px}.fincop-review-info div{display:flex;justify-content:space-between;gap:16px;font-size:13px}.fincop-review-info span{color:#64748b}.fincop-review-info strong{text-align:right;color:#1e4030}.fincop-review-actions{display:flex;gap:10px;flex-wrap:wrap}.fincop-review-actions button{flex:1;min-width:100px;border:0;border-radius:11px;padding:12px 13px;font-weight:700;cursor:pointer;transition:filter .15s,transform .15s}.fincop-review-actions button:hover{filter:brightness(.95);transform:translateY(-1px)}.fincop-review-cancel{background:#eef2f0;color:#334155}.fincop-review-approve{background:#16804c;color:#fff}.fincop-review-reject{background:#fee8e8;color:#b42318}.fincop-review-note{width:100%;box-sizing:border-box;border:1px solid #d6e2da;border-radius:10px;padding:11px;resize:vertical;font:inherit;margin:0 0 15px;min-height:70px}.fincop-review-error{color:#b42318;font-size:12px;margin:-7px 0 12px;display:none}@keyframes fincopReviewIn{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}@media(max-width:420px){.fincop-review-dialog{padding:19px}.fincop-review-actions button{min-width:calc(50% - 10px)}}
+/* Close icon: fixed square and perfectly centered, independent of site-wide button styles. */
+.fincop-review-overlay .fincop-review-dialog .fincop-review-close {
+  position:relative!important; flex:0 0 36px!important; display:grid!important;
+  place-items:center!important; width:36px!important; height:36px!important;
+  min-width:36px!important; min-height:36px!important; max-width:36px!important;
+  padding:0!important; margin:0 0 0 auto!important; box-sizing:border-box!important;
+  border:0!important; border-radius:11px!important; background:#f0f6f2!important;
+  color:#285642!important; line-height:1!important; text-align:center!important;
+  cursor:pointer!important; transform:none!important;
+}
+.fincop-review-overlay .fincop-review-close svg {
+  display:block!important; width:17px!important; height:17px!important;
+  margin:0!important; padding:0!important; flex:none!important;
+  position:static!important; transform:none!important; pointer-events:none;
+}
+.fincop-review-overlay .fincop-review-close:hover {background:#e0efe5!important;color:#086b46!important}
+.fincop-review-overlay .fincop-review-close:focus-visible {outline:3px solid #86efac!important;outline-offset:2px!important}

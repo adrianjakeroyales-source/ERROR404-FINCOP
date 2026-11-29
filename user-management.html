@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="alternate icon" type="image/x-icon" href="./favicon.ico">
+  <link rel="apple-touch-icon" href="./favicon.png">
+
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1.0" name="viewport"/>
+<title>User Management | FINCOP</title>
+<link href="style.css" rel="stylesheet"/>
+<meta content="FINCOP Financial Performance System financial performance monitoring" name="description"/><link href="./formal-theme.css" rel="stylesheet"/><link href="./dashboard-unified.css" rel="stylesheet"/><link href="logout-modal-refined.css" rel="stylesheet"/><link href="my-account-refined.css" rel="stylesheet"/><link href="fincop-all-pages-dashboard.css" rel="stylesheet"/><link rel="stylesheet" href="./fincop-polished-ui.css"/><link rel="stylesheet" href="./fincop-modern-controls.css"/><link rel="stylesheet" href="fincop-report-controls-fix.css"/>
+<link rel="stylesheet" href="./fincop-focus-ratio-fix.css"/>
+<link rel="stylesheet" href="./fincop-unified-fields-register.css"/>
+<link rel="stylesheet" href="./fincop-search-refresh.css"/>
+<link rel="stylesheet" href="./fincop-account-requests.css"/>
+<link rel="stylesheet" href="./fincop-connected.css"><script src="./fincop-connected-store.js"></script><link rel="stylesheet" href="master-ui.css">
+</head>
+<body>
+<!-- Sidebar: same navigation as the PDF -->
+<!-- SIDEBAR NAVIGATION -->
+<button aria-controls="fincoop-navigation" aria-expanded="false" class="mobile-nav-toggle" type="button">☰  Menu</button><aside class="sidebar">
+<div class="brand mmpc-brand"><span class="mmpc-brand-copy"><strong>Financial Performance Analysis &amp; Monitoring System</strong></span></div>
+<div class="side-label">
+    FINANCIAL MANAGEMENT
+   </div>
+<nav aria-label="Primary navigation" id="fincoop-navigation"><div class="nav-group"><div class="nav-heading">Overview</div><a href="dashboard.html">Dashboard</a></div><div class="nav-group"><div class="nav-heading">Financial operations</div><a href="financial-information.html">Financial Records</a><a href="research-workspace.html">Financial Statements</a><a href="expense-review.html">Expense Review</a></div><div class="nav-group"><div class="nav-heading">Analysis &amp; reporting</div><a href="financial-analysis.html">Financial Analysis</a><a href="performance-monitoring.html">Performance Monitoring</a><a href="reports.html">Reports</a></div><div class="nav-group"><div class="nav-heading">Administration</div><a aria-current="page" class="active" href="user-management.html">User Management</a><a href="audit-trail.html">Audit Trail</a><a href="settings.html">Settings</a></div></nav>
+<a class="logout" href="#" onclick="openModal('logoutModal');return false">
+    ⇥  Logout
+   </a>
+</aside>
+<div class="main">
+<!-- HEADER -->
+<header class="topbar">
+<div class="institution-heading institution-brand-2026">
+<div class="institution-title"><strong>Magarao Multi-Purpose Cooperative</strong></div>
+</div>
+<div class="top-actions">
+<input aria-label="Search financial records, reports and users" id="globalSearch" onkeydown="globalFind(event)" placeholder="Search records, reports, users..."/>
+<button aria-label="Open notifications" class="icon-button" onclick="openModal('notifications')"><svg aria-hidden="true" class="notification-bell" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path><path d="M10 21h4"></path></svg></button>
+<div class="user-menu" onclick="openModal('profileMenu')">
+<span class="avatar">
+       DS
+      </span>
+<div>
+<b>
+        Doris Y. Sena
+       </b>
+<small>
+        Manager ▾
+       </small>
+</div>
+</div>
+</div>
+</header><!-- MAIN CONTENT -->
+<main class="content">
+<p class="eyebrow" data-financial-year="">
+     FINANCIAL YEAR 2026
+    </p>
+<div class="page-heading fincop-purpose-heading">
+<div>
+<h1>User Management</h1>
+<p class="muted">Manage user accounts, roles, and access permissions.</p>
+</div>
+</div>
+<div class="um-accounts" id="um-accounts">
+<div class="table-top">
+<div>
+<h2>
+        User Accounts
+       </h2>
+
+</div>
+
+</div>
+<div class="um-toolbar"><input id="um-search" type="search" placeholder="Search users..." aria-label="Search users"><select id="um-filter" aria-label="Filter status"><option>All Statuses</option><option>Active</option><option>Inactive</option></select></div><div class="um-table-scroll"><table>
+<tr>
+<th>
+        Name
+       </th>
+<th>
+        Username / email
+       </th>
+<th>
+        Role
+       </th>
+<th>
+        Status
+       </th>
+<th class="fincop-actions-column">
+        Actions
+       </th>
+</tr>
+<tbody id="userRows">
+</tbody>
+</table></div><div class="um-footer"><span id="um-results"></span><span>Rows per page: 10</span><button type="button" class="secondary" id="um-prev">‹</button><span id="um-page">1</span><button type="button" class="secondary" id="um-next">›</button></div>
+</div>
+<section class="fincop-requests" id="account-requests" aria-labelledby="account-requests-heading"><div class="requests-heading"><div><h2 id="account-requests-heading">Account Requests</h2><p>Review registration requests and assign access roles.</p></div><span class="request-count" id="fincop-request-count">0 Pending</span></div><div class="requests-tabs" role="tablist" aria-label="Registration request status"><button type="button" class="active" data-request-tab="pending" role="tab" aria-selected="true">Pending Requests</button><button type="button" data-request-tab="rejected" role="tab" aria-selected="false">Rejected</button></div><div id="fincop-request-list" class="request-list" aria-live="polite"></div></section>
+<!-- POP-UP WINDOW -->
+<div class="modal-bg" id="userModal">
+<div class="modal">
+<div class="modal-head">
+<div class="fc-dialog-heading"><span class="fc-dialog-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M16 11h6"/></svg></span><div><h2 id="userFormTitle">
+        Edit User
+       </h2><p>Update cooperative user account details</p></div></div>
+<button aria-label="Close dialog" class="secondary" onclick="closeModal('userModal')">
+        ×
+       </button>
+</div>
+<form onsubmit="saveUser(event)">
+<div class="modal-body">
+<input id="userIndex" type="hidden"/>
+<div class="form-row">
+<div>
+<label>
+           Full Name
+          </label>
+<input id="fullName" required=""/>
+</div>
+<div>
+<label>
+           Email
+          </label>
+<input id="email" type="email"/>
+</div>
+<div>
+<label>
+           Username
+          </label>
+<input id="username" required=""/>
+</div>
+<div>
+<label>
+           Contact Number
+          </label>
+<input id="contact" type="tel" autocomplete="tel" />
+</div>
+<div>
+<label for="role">
+           Role / Position
+          </label>
+<input id="position" maxlength="80"/></div><div><label for="role">Assigned Role</label><select id="role" onchange="FCRoles.draw(this.value)"><option>Admin</option><option>Manager</option><option>Accounting Staff</option></select>
+</div>
+<div>
+<label>
+           Status
+          </label>
+<select id="userStatus">
+<option>
+            Active
+           </option>
+<option>
+            Inactive
+           </option>
+</select>
+</div>
+</div><section id="permission-details" aria-labelledby="permission-heading"><h3 id="permission-heading">Access Permissions</h3><p class="muted">Manage module access for the selected role.</p><div class="rbac-group" id="edit-permissions"></div></section>
+</div>
+<div class="modal-foot">
+<button class="secondary" onclick="closeModal('userModal')" type="button">
+         Cancel
+        </button>
+<button>
+         Save Changes
+        </button>
+</div>
+</form>
+</div>
+</div>
+</main>
+<!-- FOOTER -->
+<footer>
+<span>
+     © 2026 FINCOP | Developed by ERROR 404
+    </span>
+<span>
+     Empowering Financial Transparency and Cooperative Growth
+    </span>
+</footer>
+</div>
+<!-- POP-UP WINDOW -->
+<div class="modal-bg" id="logoutModal">
+<div aria-labelledby="logout-title" aria-modal="true" class="modal" role="dialog">
+<div class="modal-head"><div class="logout-heading"><span aria-hidden="true" class="logout-heading-icon"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24"><path d="M10 17l5-5-5-5M15 12H3"></path><path d="M12 3h6a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-6"></path></svg></span><div><h2 id="logout-title">Logout Confirmation</h2><p class="logout-subtitle">Confirm your sign out</p></div></div><button aria-label="Close logout dialog" class="logout-close" onclick="closeModal('logoutModal')" type="button"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"></path></svg></button></div>
+<div class="modal-body" style="text-align:center;padding:45px">Are you sure you want to log out of FINCOP?</div>
+<div class="modal-foot">
+<button class="secondary" onclick="closeModal('logoutModal')">
+      Cancel
+     </button>
+<button class="danger" onclick="sessionStorage.removeItem('fincoopLogin');location.href='index.html'"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M10 17l5-5-5-5M15 12H3"></path><path d="M12 3h6a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-6"></path></svg> Logout</button>
+</div>
+</div>
+</div>
+<!-- POP-UP WINDOW -->
+<div class="modal-bg" id="notifications">
+<div class="modal">
+<div class="modal-head">
+<h2>
+      Notifications
+     </h2>
+<button aria-label="Close dialog" class="secondary" onclick="closeModal('notifications')">
+      ×
+     </button>
+</div>
+<div class="modal-body">
+<div class="alert-row">
+<b>
+       Q4 financial report is ready
+      </b>
+<small>
+       View related details
+      </small>
+</div>
+<div class="alert-row">
+<b>
+       Expense review requires attention
+      </b>
+<small>
+       View related details
+      </small>
+</div>
+<div class="alert-row">
+<b>
+       Treasury balance updated
+      </b>
+<small>
+       View related details
+      </small>
+</div>
+<div class="alert-row">
+<b>
+       New user account created
+      </b>
+<small>
+       View related details
+      </small>
+</div>
+</div>
+</div>
+</div>
+<!-- POP-UP WINDOW -->
+<div aria-labelledby="accountDialogTitle" aria-modal="true" class="modal-bg" id="profileMenu" role="dialog"><div class="modal account-modal"><div class="account-head"><span class="account-heading-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><circle cx="12" cy="8" r="4"></circle><path d="M4 21v-2a8 8 0 0 1 16 0v2"></path></svg></span><div class="account-heading-copy"><h2 id="accountDialogTitle">My Account</h2><p>Manage your profile and account preferences</p></div><button aria-label="Close My Account" class="account-close" onclick="closeModal('profileMenu')" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"></path></svg></button></div><div class="account-options"><a class="account-option" href="profile.html"><span class="account-option-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M15 20v-1a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v1"></path><circle cx="8.5" cy="7" r="4"></circle><path d="m16 11 5-5 2 2-5 5-3 1z"></path></svg></span><span class="account-option-copy"><strong>My Profile</strong><small>View and edit personal information</small></span><span class="account-chevron"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m9 18 6-6-6-6"></path></svg></span></a>
+<a class="account-option" href="settings.html"><span class="account-option-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"></path><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06-1.87 1.87-.06-.06A1.7 1.7 0 0 0 16 18.4a1.7 1.7 0 0 0-1 1.56V21h-6v-1.04a1.7 1.7 0 0 0-1-1.56 1.7 1.7 0 0 0-1.87.34l-.06.06-1.87-1.87.06-.06A1.7 1.7 0 0 0 4.6 15 1.7 1.7 0 0 0 3.04 14H2v-4h1.04A1.7 1.7 0 0 0 4.6 9a1.7 1.7 0 0 0-.34-1.87L4.2 7.07 6.07 5.2l.06.06A1.7 1.7 0 0 0 8 5.6 1.7 1.7 0 0 0 9 4.04V3h6v1.04a1.7 1.7 0 0 0 1 1.56 1.7 1.7 0 0 0 1.87-.34l.06-.06 1.87 1.87-.06.06A1.7 1.7 0 0 0 19.4 9a1.7 1.7 0 0 0 1.56 1H22v4h-1.04A1.7 1.7 0 0 0 19.4 15Z"></path></svg></span><span class="account-option-copy"><strong>Account Settings</strong><small>Manage account preferences</small></span><span class="account-chevron"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m9 18 6-6-6-6"></path></svg></span></a>
+<a class="account-option" href="settings.html#security"><span class="account-option-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path><path d="m9 12 2 2 4-4"></path></svg></span><span class="account-option-copy"><strong>Security Settings</strong><small>Manage account security</small></span><span class="account-chevron"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m9 18 6-6-6-6"></path></svg></span></a></div></div></div>
+
+<style>
+.fincop-delete-user{margin:0;background:#fff0f0!important;border:1px solid #f5c5c5!important;border-radius:10px;color:#c62828!important;padding:10px 14px;font:inherit;font-weight:600;cursor:pointer;transition:background .2s,border-color .2s}
+.fincop-delete-user:hover,.fincop-delete-user:focus-visible{background:#fee2e2!important;border-color:#ef9a9a!important;color:#b91c1c!important;outline:none}
+.fincop-actions-column{text-align:center!important;vertical-align:middle!important}
+.fincop-user-actions{display:flex;justify-content:center;align-items:center;gap:8px;white-space:nowrap}
+.fincop-user-actions .fincop-edit-user{margin:0!important}
+.fincop-user-actions .fincop-delete-user svg,.fincop-user-actions .fincop-delete-user i{color:#c62828!important;stroke:#c62828!important}
+.fincop-delete-dialog{max-width:460px;width:calc(100% - 32px)}
+.fincop-delete-dialog .modal-body{padding:22px 28px;line-height:1.6}
+.fincop-delete-dialog .modal-foot{display:flex;justify-content:flex-end;gap:10px;padding:16px 28px 24px}
+.fincop-delete-dialog .danger{background:#b42318;color:white;border:0;border-radius:9px;padding:10px 17px;cursor:pointer}
+</style>
+<div class="modal-bg" id="deleteUserModal" role="dialog" aria-modal="true" aria-labelledby="deleteUserTitle">
+  <div class="modal fincop-delete-dialog">
+    <div class="modal-head"><h2 id="deleteUserTitle">Delete System User</h2><button type="button" class="secondary" aria-label="Close delete confirmation" onclick="closeModal('deleteUserModal')">×</button></div>
+    <div class="modal-body"><p id="deleteUserMessage"></p><p class="muted">This revokes account access. Financial records and audit logs are preserved.</p></div>
+    <div class="modal-foot"><button type="button" class="secondary" onclick="closeModal('deleteUserModal')">Cancel</button><button type="button" class="danger" onclick="confirmDeleteUser()">Delete User</button></div>
+  </div>
+</div>
+<script>
+let pendingDeleteUserIndex=null;
+function isAdmin(){return window.fincopDemoRole?.()==='Admin'}
+function protectedUser(u){return u.username===JSON.parse(sessionStorage.getItem('fincopDemoSession')||'null')?.username||u.role==='Admin'}
+function requestDeleteUser(index){const u=users[index];if(!isAdmin()||!u||protectedUser(u))return;pendingDeleteUserIndex=index;document.getElementById('deleteUserMessage').textContent='Are you sure you want to delete '+u.name+'?';openModal('deleteUserModal')}
+function confirmDeleteUser(){const u=users[pendingDeleteUserIndex];if(!isAdmin()||!u||protectedUser(u))return;users.splice(pendingDeleteUserIndex,1);localStorage.setItem('fincoopUsers',JSON.stringify(users));const k='fincopDemoCredentials';localStorage.setItem(k,JSON.stringify(JSON.parse(localStorage.getItem(k)||'[]').filter(x=>x.username!==u.username)));window.FCStore?.log('Delete','User Management',u,null);pendingDeleteUserIndex=null;showUsers();closeModal('deleteUserModal')}
+</script>
+
+<!-- JAVASCRIPT FUNCTIONS -->
+<script>
+   function openModal(id){document.getElementById(id).classList.add('show')}function closeModal(id){document.getElementById(id).classList.remove('show')}function globalFind(e){if(e.key==='Enter'){location.href='financial-information.html?search='+encodeURIComponent(e.target.value)}}
+  </script>
+<!-- JAVASCRIPT FUNCTIONS -->
+<script>
+var users=[];
+function showUsers(){users=JSON.parse(localStorage.getItem('fincoopUsers')||'[]');const b=document.getElementById('userRows');b.replaceChildren();users.forEach((u,i)=>{const tr=document.createElement('tr');[u.name,u.username+(u.email?' / '+u.email:''),u.role,u.status].forEach(v=>{const td=document.createElement('td');td.textContent=v;tr.append(td)});const td=document.createElement('td');td.className='fincop-actions-column';const wrap=document.createElement('div');wrap.className='fincop-user-actions';for(const [name,cls,fn,path] of [['Edit','secondary fincop-edit-user',()=>editUser(i),'M12 20h9M16 4l4 4-12 12H4v-4z'],['Delete','fincop-delete-user',()=>requestDeleteUser(i),'M3 6h18M8 6V3h8v3M6 6l1 15h10l1-15M10 10v7M14 10v7']]){const btn=document.createElement('button');btn.type='button';btn.className=cls;btn.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="'+path+'"/></svg> '+name;btn.onclick=fn;btn.disabled=name==='Delete'&&protectedUser(u);wrap.append(btn)}td.append(wrap);tr.append(td);b.append(tr)})}
+function editUser(i){if(!isAdmin())return;const u=users[i];for(const [id,v] of Object.entries({userIndex:i,fullName:u.name,email:u.email||'',username:u.username,contact:u.contact||'',position:u.position||u.role,role:u.role,userStatus:u.status}))document.getElementById(id).value=v;document.getElementById('role').disabled=protectedUser(u);document.getElementById('userStatus').disabled=protectedUser(u);document.getElementById('username').readOnly=true;FCRoles.draw(u.role);openModal('userModal')}
+function saveUser(e){e.preventDefault();if(!isAdmin())return;const get=id=>document.getElementById(id).value.trim(),i=Number(get('userIndex')),old=users[i];if(!old)return;const r=get('role'),u={...old,name:get('fullName'),email:get('email'),contact:get('contact'),position:get('position'),role:r,status:get('userStatus')};if(!u.name||users.some((x,j)=>j!==i&&u.email&&x.email?.toLowerCase()===u.email.toLowerCase())){alert('Enter a name and unique email.');return}if(protectedUser(old)&&(r!==old.role||u.status!==old.status))return;if(r==='Admin'&&old.role!=='Admin'&&!confirm('Grant full administrator access?'))return;const d=Object.fromEntries([...document.querySelectorAll('#edit-permissions input')].map(c=>[c.dataset.page,c.checked]));if(!confirm('Save account changes and apply permissions to all users assigned to '+r+'?'))return;users[i]=u;localStorage.setItem('fincoopUsers',JSON.stringify(users));const k='fincopDemoCredentials',creds=JSON.parse(localStorage.getItem(k)||'[]');creds.forEach(c=>{if(c.username===old.username){c.role=r;c.email=u.email||c.email}});localStorage.setItem(k,JSON.stringify(creds));FCRoles.save(r,d);window.FCStore?.log('Update','User Management',old,u);showUsers();closeModal('userModal')}
+document.addEventListener('DOMContentLoaded',showUsers);
+</script>
+<script defer="True" src="ux-enhancements.js"></script><script src="./formal-icons.js" type="module"></script><script defer="" src="./fincop-shared-preferences.js"></script>
+<link rel="stylesheet" href="./notifications-refined.css"><script defer src="./notifications-refined.js"></script>
+<script defer src="./fincop-role-auth.js"></script><link rel="stylesheet" href="./fincop-role-auth.css"><script defer src="./fincop-polished-ui.js"></script><script defer src="./fincop-modern-controls.js"></script><script defer src="./fincop-account-requests.js"></script><script defer src="./fincop-connected-pages.js"></script><script src="master-ui.js"></script>
+<link rel="stylesheet" href="./search-background-focus.css">
+<link rel="stylesheet" href="./role-permissions.css"><script defer src="./role-permissions.js"></script><link rel="stylesheet" href="user-management-refined.css"><script defer src="./user-management-icons.js"></script></body>
+</html>

@@ -1,0 +1,11 @@
+/* FINCOP login: logo and tagline only; original sign-in form unchanged. */
+.login .login-left {
+  display:flex!important; align-items:center!important; justify-content:center!important;
+  padding:clamp(28px,5vw,72px)!important;
+  background:linear-gradient(145deg,#07533b,#063b30)!important;
+  min-width:0; min-height:100vh;
+}
+.login-brand-visual {width:100%;max-width:520px;display:flex;flex-direction:column;align-items:center;gap:26px;text-align:center}
+.login-feature-logo {display:block;width:min(100%,420px);height:auto;aspect-ratio:1;object-fit:contain;border-radius:50%;background:#fff;box-shadow:0 20px 55px rgba(0,0,0,.18)}
+.login-feature-tagline {color:#fff!important;font-size:clamp(17px,2vw,25px)!important;font-weight:600;line-height:1.45;letter-spacing:.005em;margin:0!important;max-width:440px;text-wrap:balance}
+@media(max-width:850px){.login .login-left{min-height:unset!important;padding:32px 22px!important}.login-brand-visual{gap:16px}.login-feature-logo{width:min(52vw,220px)}.login-feature-tagline{font-size:17px!important}}

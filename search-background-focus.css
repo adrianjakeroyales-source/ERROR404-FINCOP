@@ -1,0 +1,45 @@
+/* Search-only focus: background feedback, no green outline or halo. */
+html body .fc-search-shell:focus-within {
+  border-color: var(--fc-search-border, #d9e3dd) !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: #eef5f0 !important;
+}
+html body .fc-search-shell > input:is(:focus, :focus-visible),
+html body .topbar .fc-search-shell > input#globalSearch:focus {
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+html body input:is([type="search"], [placeholder*="search" i], [aria-label*="search" i], #globalSearch, #search):not(.fc-search-shell > input):focus {
+  border-color: #d9e3dd !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: #eef5f0 !important;
+}
+html body :is(.search-box,.searchbar,.search-field,.search-wrap):focus-within {
+  border-color: #d9e3dd !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+/* Override the more specific master UI focus-visible rule on text searches only. */
+html body :is(.main .content, .topbar, header, #analysisApp, body) input:is(#globalSearch,#search,[type="search"],[placeholder*="search" i],[aria-label*="search" i],.fc-search-shell > input):is(:focus,:focus-visible,:active) {
+ outline: none !important;
+ outline-offset: 0 !important;
+ box-shadow: none !important;
+ border-color: #d9e3dd !important;
+ background: #eef5f0 !important;
+}
+html body :is(.main .content,.topbar,header,#analysisApp,body) .fc-search-shell > input:is(:focus,:focus-visible,:active) {
+ border: 0 !important;
+ outline: none !important;
+ box-shadow: none !important;
+ background: transparent !important;
+}
+html body .fc-search-shell > input:is(:focus,:focus-visible,:active):is(*,#fincop-search-specificity) {
+ border: 0 !important; outline: none !important; box-shadow: none !important; background: transparent !important;
+}
+html body input:is([placeholder*="search" i],[aria-label*="search" i],[type="search"],#search,#globalSearch):not(.fc-search-shell > input):is(:focus,:focus-visible,:active) {
+ outline: none !important; box-shadow: none !important; border-color:#d9e3dd !important; background:#eef5f0 !important;
+}

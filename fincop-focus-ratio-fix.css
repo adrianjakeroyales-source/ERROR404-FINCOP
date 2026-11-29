@@ -1,0 +1,33 @@
+/* FINCOP consistent search focus and divider-free ratio analysis dialogs */
+.fincop-ratio-modal .ratio-modal-header,
+#ratioDetails .ratio-modal-header,
+.ratio-modal-header {
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+}
+/* Keep the visual rhythm of the dialog without a separator. */
+.fincop-ratio-modal .ratio-modal-content { padding-top: 22px; }
+/* Shared FINCOP green focus state for search controls across all pages. */
+input[type="search"]:focus,
+input[type="text"][placeholder*="Search"]:focus,
+input[type="text"][placeholder*="search"]:focus,
+.search-input:focus,
+.search-box input:focus,
+.searchbar input:focus,
+.search-field input:focus,
+.search-wrap input:focus,
+[class*="search"] input:focus {
+  border-color: #087348 !important;
+  outline: 2px solid rgba(8,115,72,.20) !important;
+  outline-offset: 0 !important;
+  box-shadow: 0 0 0 3px rgba(8,115,72,.10) !important;
+  background-color: #fff !important;
+  caret-color: #087348;
+}
+.search-box:focus-within,
+.searchbar:focus-within,
+.search-field:focus-within,
+.search-wrap:focus-within {
+  border-color: #087348 !important;
+  box-shadow: 0 0 0 3px rgba(8,115,72,.10) !important;
+}

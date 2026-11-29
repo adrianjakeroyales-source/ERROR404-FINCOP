@@ -1,0 +1,1 @@
+All six pairs of report-card buttons now have matching 132x44 px dimensions. Export remains outlined instead of turning green on hover/click. Modal Export Report now uses the same outline styling as Print. Existing onclick functions are preserved. No other data connections changed.

@@ -1,0 +1,18 @@
+#fcAudit{padding:24px}#fcAudit h2{margin:0 0 18px;color:#183c2c}.audit-toolbar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;align-items:center}.audit-toolbar input,.audit-toolbar select{width:160px;height:44px;margin:0}.audit-toolbar input[type=search]{width:190px}.audit-toolbar button{width:132px;height:44px}.audit-scroll{overflow-x:auto}.audit-scroll table{width:100%;min-width:740px}.audit-scroll th{background:#f1f5f2}.audit-empty{text-align:center;padding:48px!important}.audit-empty p{color:#718479;margin:8px 0}.audit-footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px;font-size:12px}.audit-footer span:first-child{margin-right:auto}.audit-dialog{width:min(680px,calc(100% - 32px));max-height:85vh;overflow:auto;border:1px solid #dce8df;border-radius:16px;padding:24px;color:#183c2c;background:white}.audit-dialog::backdrop{background:#163a2b66;backdrop-filter:blur(3px)}.audit-head,.audit-detail{display:flex;justify-content:space-between;gap:12px;align-items:center}.audit-section{background:#f3f7f5;border:1px solid #dce8df;border-radius:10px;padding:16px;margin:14px 0}.audit-section h3{color:#087348;margin:0 0 12px}.audit-detail{padding:6px 0;font-size:13px}.audit-values{display:grid;grid-template-columns:1fr 1fr;gap:12px}.audit-values pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:220px;overflow:auto;background:white;padding:10px;font-size:12px}.audit-dialog>button{width:100%;height:44px}.audit-toolbar input[type=search]:focus{background:#eef5f0!important;outline:none!important;box-shadow:none!important;border-color:#d9e3dd!important}@media(max-width:550px){.audit-values{grid-template-columns:1fr}.audit-toolbar input,.audit-toolbar select,.audit-toolbar input[type=search]{width:100%}}
+
+/* Match outlined export controls; scoped to Audit Trail CSV only. */
+html body #fcAudit .audit-toolbar button.audit-export-csv.secondary {
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:7px!important;
+ width:132px!important;min-width:132px!important;height:44px!important;padding:0 10px!important;
+ font-size:12px!important;font-weight:600!important;white-space:nowrap!important;
+ background:#fff!important;color:#087348!important;border:1px solid #087348!important;
+ box-shadow:none!important;transform:none!important;outline:none!important;
+}
+html body #fcAudit .audit-toolbar button.audit-export-csv.secondary:hover {background:#eef5f0!important;color:#087348!important;box-shadow:none!important;transform:none!important;}
+html body #fcAudit .audit-toolbar button.audit-export-csv.secondary:active {background:#fff!important;color:#087348!important;box-shadow:none!important;transform:none!important;}
+html body #fcAudit .audit-toolbar button.audit-export-csv.secondary:focus-visible {outline:2px solid #087348!important;outline-offset:2px!important;}
+html body #fcAudit .audit-toolbar button.audit-export-csv.secondary svg {width:16px!important;height:16px!important;flex:0 0 16px!important;margin:0!important;color:inherit!important;}
+
+/* Keep export label on one line, including icon-generated wrappers. */
+html body #fcAudit .audit-toolbar button.audit-export-csv.secondary * {white-space:nowrap!important;overflow-wrap:normal!important;word-break:normal!important;}
+html body #fcAudit .audit-toolbar button.audit-export-csv.secondary span {flex-shrink:0!important;width:auto!important;max-width:none!important;}

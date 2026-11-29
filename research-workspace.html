@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<link href="./favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="./favicon.ico" rel="alternate icon" type="image/x-icon"/>
+<link href="./favicon.png" rel="apple-touch-icon"/>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Financial Statements | FINCOP</title><link href="style.css" rel="stylesheet"><link href="./formal-theme.css" rel="stylesheet"><link href="fincop-all-pages-dashboard.css" rel="stylesheet"><link href="./fincop-polished-ui.css" rel="stylesheet"/><style>
+/* Consistent modern section heading icons — Financial Statements */
+.fp-section-heading h2.fp-heading-with-icon {display:flex;align-items:center;gap:12px;min-width:0;line-height:1.35;}
+.fp-heading-icon {display:inline-flex;align-items:center;justify-content:center;flex:0 0 40px;width:40px;height:40px;border-radius:12px;background:#e6f5ec;color:#087348;}
+.fp-heading-icon svg {width:21px;height:21px;display:block;flex-shrink:0;}
+@media(max-width:480px){.fp-heading-icon{flex-basis:36px;width:36px;height:36px}.fp-heading-icon svg{width:19px;height:19px}.fp-section-heading h2.fp-heading-with-icon{gap:9px}}
+</style>
+<link href="./fincop-modern-controls.css" rel="stylesheet"/><link href="fincop-report-controls-fix.css" rel="stylesheet"/>
+<link href="./fincop-focus-ratio-fix.css" rel="stylesheet"/>
+<link href="./fincop-unified-fields-register.css" rel="stylesheet"/>
+<link href="./fincop-search-refresh.css" rel="stylesheet"/>
+<link rel="stylesheet" href="./fincop-connected.css"><script src="./fincop-connected-store.js"></script><link rel="stylesheet" href="./financial-records-redesign.css"><link rel="stylesheet" href="master-ui.css">
+</head><body>
+<button aria-controls="fincoop-navigation" aria-expanded="false" class="mobile-nav-toggle" type="button">☰  Menu</button><aside class="sidebar"><div class="brand mmpc-brand"><span class="mmpc-brand-copy"><strong>Financial Performance Analysis &amp; Monitoring System</strong></span></div><div class="side-label">FINANCIAL MANAGEMENT</div><nav aria-label="Primary navigation" id="fincoop-navigation"><div class="nav-group"><div class="nav-heading">Overview</div><a href="dashboard.html">Dashboard</a></div><div class="nav-group"><div class="nav-heading">Financial operations</div><a href="financial-information.html">Financial Records</a><a aria-current="page" class="active" href="research-workspace.html">Financial Statements</a><a href="expense-review.html">Expense Review</a></div><div class="nav-group"><div class="nav-heading">Analysis &amp; reporting</div><a href="financial-analysis.html">Financial Analysis</a><a href="performance-monitoring.html">Performance Monitoring</a><a href="reports.html">Reports</a></div><div class="nav-group"><div class="nav-heading">Administration</div><a href="user-management.html">User Management</a><a href="audit-trail.html">Audit Trail</a><a href="settings.html">Settings</a></div></nav><a class="logout" href="index.html">← Sign out</a></aside>
+<div class="main"><header class="topbar">
+<div class="institution-heading institution-brand-2026">
+<div class="institution-title"><strong>Magarao Multi-Purpose Cooperative</strong></div>
+</div>
+<div class="top-actions">
+<input aria-label="Search financial records, reports and users" id="globalSearch" onkeydown="globalFind(event)" placeholder="Search records, reports, users..."/>
+<button aria-label="Open notifications" class="icon-button" onclick="openModal('notifications')"><svg aria-hidden="true" class="notification-bell" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path><path d="M10 21h4"></path></svg></button>
+<div class="user-menu" onclick="openModal('profileMenu')">
+<span class="avatar">
+       DS
+      </span>
+<div>
+<b>
+        Doris Y. Sena
+       </b>
+<small>
+        Manager ▾
+       </small>
+</div>
+</div>
+</div>
+</header><main class="content fin-wrap fp-workspace dashboard-matched-workspace">
+<section class="fp-hero fincop-purpose-heading"><div><p class="eyebrow" data-financial-year="">FINANCIAL YEAR 2026</p><h1>Financial Statements</h1><p class="muted">Prepare and manage the cooperative’s financial statements.</p></div><button class="fp-add" id="addRecordBtn" type="button">New Statement</button></section>
+<section class="card fin-panel fr-card" id="statementPanel"><div class="fp-section-heading"><h2 class="fp-heading-with-icon"><span class="fp-heading-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 7h8M8 12h8M8 17h8"/></svg></span>Financial Statements</h2></div><div class="tabs fr-tabs" id="categoryTabs"></div><div class="fr-toolbar"><input id="search" placeholder="Search statements..." aria-label="Search statements"><input type="month" id="periodFilter" aria-label="Reporting month"><select id="statusFilter" aria-label="Filter status"><option value="">All statuses</option><option>Ready</option><option>Incomplete</option></select><button class="secondary" id="exportBtn">↓ Export</button><button class="secondary" id="printBtn">Print</button></div><div class="fin-table-wrap"><table class="fin-table fp-table"><thead><tr><th>Statement Type</th><th>Period</th><th>Date Created</th><th>Status</th><th>Actions</th></tr></thead><tbody id="recordsBody"></tbody></table></div><div class="table-footer"><span id="recordCount"></span><div class="fr-pagination"><span class="fr-page-size">Rows per page: 10</span><button class="secondary" id="prevPage">Previous</button><b id="pageNumber">1</b><button class="secondary" id="nextPage">Next</button></div></div></section>
+<div class="fp-modal fc-edit-modal" hidden="" id="recordModal"><div class="fp-modal-backdrop" data-close-modal=""></div><section aria-labelledby="dialogTitle" aria-modal="true" class="fp-dialog" role="dialog"><div class="fp-section-heading"><span aria-hidden="true" class="fc-edit-icon"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M12 20H4V4h12v6M8 8h4M8 12h3M13 17l6-6 3 3-6 6-4 1z"></path></svg></span><div class="fc-edit-heading"><h2 id="dialogTitle">New Financial Statement</h2><p class="fc-edit-subtitle">Enter verified monthly balances and cash flows. Income and expenses are retrieved from dated financial records when available.</p></div><button aria-label="Close dialog" class="fp-close" id="closeModal" type="button">×</button></div><form id="finForm"><div class="fin-form"><section class="fc-edit-group"><h3>Reporting period</h3><div class="fc-edit-grid"><label>Statement type<select name="statementType"><option>Statement of Financial Position</option><option>Income Statement</option><option>Cash Flow Statement</option></select></label><label>Reporting month<input id="period" name="period" required="" type="month"/></label></div></section><section class="fc-edit-group"><h3>Income and expenses</h3><div class="fc-edit-grid"><label>Total revenue (₱)<input min="0" name="revenue" required="" step="0.01" type="number"/></label><label>Total expenses / actual (₱)<input min="0" name="expenses" required="" step="0.01" type="number"/></label><label>Budgeted expenses (₱)<input min="0" name="budget" required="" step="0.01" type="number"/></label></div></section><section class="fc-edit-group"><h3>Assets, liabilities and equity</h3><div class="fc-edit-grid"><label>Current assets (₱)<input min="0" name="currentAssets" required="" step="0.01" type="number"/></label><label>Current liabilities (₱)<input min="0" name="currentLiabilities" required="" step="0.01" type="number"/></label><label>Total assets (₱)<input min="0" name="assets" required="" step="0.01" type="number"/></label><label>Total liabilities (₱)<input min="0" name="liabilities" required="" step="0.01" type="number"/></label><label>Equity (₱)<input min="0" name="equity" required="" step="0.01" type="number"/></label></div></section></div><div class="fc-extra-fields"><h3>Additional statement inputs (optional)</h3><label>Inventory<input type="number" step="0.01" min="0" name="inventory"></label><label>Average assets (optional)<input type="number" step="0.01" min="0" name="averageAssets"></label><label>Opening cash<input type="number" step="0.01" min="0" name="openingCash"></label><label>Operating cash flow<input type="number" step="0.01"  name="operatingCash"></label><label>Investing cash flow<input type="number" step="0.01"  name="investingCash"></label><label>Financing cash flow<input type="number" step="0.01"  name="financingCash"></label></div><div class="fin-actions"><button class="secondary" id="cancelModal" type="button">Cancel</button><button class="fp-add" type="submit">Save record</button><span aria-live="polite" class="fin-status" id="formStatus" role="status"></span></div></form></section></div>
+</main><footer>
+<span>
+     © 2026 FINCOP | Developed by ERROR 404
+    </span>
+<span>
+     Empowering Financial Transparency and Cooperative Growth
+    </span>
+</footer></div><link href="workspace-enhanced.css" rel="stylesheet"/><link href="workspace-dashboard-match.css" rel="stylesheet"/><link href="./dashboard-unified.css" rel="stylesheet"/><link href="./workspace-actions-fix.css" rel="stylesheet"/><script defer src="./fincop-financial-model.js"></script><script defer="" src="research-workspace.js"></script><script defer="True" src="ux-enhancements.js"></script><script src="./formal-icons.js" type="module"></script><script defer="" src="./fincop-shared-preferences.js"></script>
+<link href="./notifications-refined.css" rel="stylesheet"/><script defer="" src="./notifications-refined.js"></script>
+<script defer="" src="./fincop-polished-ui.js"></script><script defer="" src="./fincop-modern-controls.js"></script><script defer="" src="./fincop-role-auth.js"></script><link href="./fincop-role-auth.css" rel="stylesheet"/><link href="./fincop-monthly-record-green-focus.css" rel="stylesheet"><link href="./fincop-review-actions.css" rel="stylesheet"/><link href="./fincop-record-details.css" rel="stylesheet"/><script src="./fincop-record-details.js"></script><link href="./fincop-edit-records.css" rel="stylesheet"/><link rel="stylesheet" href="./fincop-three-module-layout.css">
+<script src="master-ui.js"></script>
+<link rel="stylesheet" href="./search-background-focus.css">
+<link rel="stylesheet" href="./role-permissions.css"><script defer src="./role-permissions.js"></script></body></html>

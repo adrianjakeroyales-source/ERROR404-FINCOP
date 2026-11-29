@@ -1,0 +1,22 @@
+/* FINCOP My Account dialog */
+#profileMenu.modal-bg{background:rgba(4,28,20,.56);backdrop-filter:blur(3px);padding:20px;z-index:100}
+#profileMenu .account-modal{width:min(100%,490px);border:0;border-radius:20px;padding:27px 29px 29px;background:#fff;box-shadow:0 24px 70px rgba(5,42,28,.22);overflow-y:auto}
+#profileMenu .account-head{display:flex;align-items:center;gap:14px;margin:0 0 25px;border:0}
+#profileMenu .account-heading-icon{width:49px;height:49px;flex:none;display:grid;place-items:center;border-radius:13px;background:#e8f5ed;color:#16804c}
+#profileMenu svg{width:22px;height:22px;display:block}
+#profileMenu .account-heading-copy{flex:1;min-width:0}
+#profileMenu .account-heading-copy h2{margin:0 0 4px;color:#173c2a;font-size:21px;line-height:1.2;font-weight:750}
+#profileMenu .account-heading-copy p{margin:0;color:#738279;font-size:12px;line-height:1.5}
+#profileMenu .account-close{flex:none;display:grid;place-items:center;width:34px;height:34px;padding:0;border:0;border-radius:9px;background:transparent;color:#79867e;cursor:pointer}
+#profileMenu .account-close:hover{background:#f2f5f3}
+#profileMenu .account-close svg{width:18px;height:18px}
+#profileMenu .account-options{display:grid;gap:11px}
+#profileMenu .account-option{display:flex;align-items:center;gap:14px;min-height:73px;padding:13px 15px;border:1px solid transparent;border-radius:12px;background:#f5f8f6;text-decoration:none;color:inherit;transition:background .15s,border-color .15s,transform .15s}
+#profileMenu .account-option:hover,#profileMenu .account-option:focus-visible{background:#eaf5ee;border-color:#cce4d5;transform:translateY(-1px);outline:none}
+#profileMenu .account-option-icon{display:grid;place-items:center;flex:none;color:#16804c}
+#profileMenu .account-option-copy{display:flex;flex:1;flex-direction:column;gap:4px;min-width:0}
+#profileMenu .account-option-copy strong{font-size:14px;font-weight:700;color:#1d392b}
+#profileMenu .account-option-copy small{font-size:12px;line-height:1.35;color:#748279}
+#profileMenu .account-chevron{flex:none;color:#a1ada5}
+#profileMenu .account-chevron svg{width:18px;height:18px}
+@media(max-width:480px){#profileMenu .account-modal{padding:22px 19px}#profileMenu .account-heading-copy h2{font-size:19px}#profileMenu .account-option{padding:12px;gap:11px}}

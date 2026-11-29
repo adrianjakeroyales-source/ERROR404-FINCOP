@@ -1,0 +1,16 @@
+FINCOOP MAGARAO — Vite Project
+
+1. Install Node.js 20.19+ or 22.12+ (recommended for current Vite versions).
+2. Open the FINCOOP_MAGARAO folder in VS Code (the folder containing package.json).
+3. Open Terminal > New Terminal.
+4. Run: npm install
+5. Run: npm run dev
+6. Open the Local URL printed by Vite (usually http://localhost:5173/).
+
+Do NOT double-click index.html: Vite module paths require a dev server.
+
+If npm is not recognized: install Node.js and restart VS Code.
+If npm install fails: check internet/proxy settings and send the complete terminal error.
+If the page is blank: open browser Developer Tools (F12), Console, and send the first red error.
+
+Note: demo authentication and local browser storage are not secure production backend features.

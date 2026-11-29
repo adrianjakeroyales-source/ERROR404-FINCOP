@@ -1,0 +1,29 @@
+.role-config{margin:20px 0;padding:24px}.role-config h2{margin:0 0 8px}.role-config p{color:#64748b}.role-config select{max-width:280px;margin:8px 0 16px;display:block}.rbac-grid{background:#f3f7f5;border-radius:12px;padding:12px 18px}.rbac-grid label{display:flex!important;align-items:center;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid #e2ebe5}.rbac-grid label:last-child{border:0}.rbac-grid input[type=checkbox]{width:18px!important;height:18px!important;accent-color:#087f4b;flex:none}.rbac-actions{display:flex;gap:12px;margin-top:16px}.rbac-actions button{flex:1}.role-config #rbac-status{color:#087348}
+.um-shell{padding:24px}.um-heading{display:flex;align-items:center;gap:12px;margin-bottom:18px}.um-heading h2{margin:0}.um-icon{display:grid;place-items:center;background:#e7f3ec;color:#087f4b;width:40px;height:40px;border-radius:10px;font-size:24px}.um-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}.um-tabs button{background:#fff!important;color:#64748b!important;border:0!important;box-shadow:none!important;min-height:42px;padding:10px 16px}.um-tabs button.active{background:#e7f3ec!important;color:#087f4b!important}.um-shell .um-panel{margin:0!important;padding:0!important;border:0!important;box-shadow:none!important;background:transparent!important}.um-shell [hidden]{display:none!important}.um-toolbar,.um-footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0}.um-toolbar input{max-width:240px}.um-toolbar select{max-width:160px}.um-footer{font-size:12px;color:#64748b}.um-footer span:first-child{margin-right:auto}.um-table-scroll{overflow-x:auto}.um-shell .rbac-grid{display:grid;gap:14px;background:none;padding:0}.rbac-group{border:1px solid #e2ebe5;border-radius:12px;padding:14px 18px}.rbac-group h3{font-size:13px;color:#087f4b;margin:0 0 8px}.rbac-group input[type=checkbox]{appearance:none!important;width:36px!important;height:20px!important;border:0!important;border-radius:20px!important;background:#cbd5d1!important;position:relative;cursor:pointer;box-shadow:none!important}.rbac-group input[type=checkbox]:checked{background:#087f4b!important}.rbac-group input[type=checkbox]:before{content:'';position:absolute;left:3px;top:3px;width:14px;height:14px;border-radius:50%;background:white;transition:transform .15s}.rbac-group input[type=checkbox]:checked:before{transform:translateX(16px)}.rbac-group input:disabled{opacity:.6;cursor:not-allowed}.um-shell .rbac-actions{max-width:420px;margin-left:auto}.um-shell .role-config select{width:100%}@media(max-width:600px){.um-shell{padding:14px}.um-tabs button{padding:8px;font-size:12px}.um-toolbar input,.um-toolbar select{max-width:100%}}
+
+/* Restore comfortable, standard spacing within User Administration. */
+.um-shell.card{padding:24px!important;box-sizing:border-box}
+.um-shell .um-heading{gap:12px;margin-bottom:20px}
+.um-shell .um-tabs{gap:8px;margin-bottom:24px}
+.um-shell .um-tabs button{padding:10px 16px!important;line-height:1.5}
+.um-shell .um-panel{line-height:1.5}
+.um-shell .table-top{padding:0 0 12px!important}
+.um-shell .table-top h2,.um-shell .role-config h2{margin:0 0 6px!important}
+.um-shell .role-config>p{margin:0 0 16px;line-height:1.5}
+.um-shell .role-config>label{display:block;margin:0 0 6px}
+.um-shell .role-config>select{margin:0 0 20px;padding:10px 12px!important;min-height:44px}
+.um-shell .rbac-grid{gap:16px}
+.um-shell .rbac-group{padding:16px 20px!important;box-sizing:border-box}
+.um-shell .rbac-group h3{margin:0 0 8px!important;line-height:1.5}
+.um-shell .rbac-group label{padding:12px 0!important;margin:0!important;line-height:1.5;gap:16px}
+.um-shell .rbac-actions{gap:12px;margin-top:20px}
+.um-shell .rbac-actions button{padding:10px 16px!important;min-height:44px}
+.um-shell #rbac-status{margin-top:12px}
+.um-shell .um-table-scroll th,.um-shell .um-table-scroll td{padding:12px 14px!important;line-height:1.5}
+.um-shell .um-toolbar{gap:12px;margin:12px 0 18px}
+.um-shell .um-footer{gap:12px;margin:16px 0 0}
+.um-shell .fincop-requests .request-item{padding:16px 20px!important;gap:16px}
+.um-shell .fincop-requests .request-empty{padding:32px 20px!important;line-height:1.5}
+.um-shell .fincop-requests .request-actions button{padding:10px 14px!important}
+@media(max-width:600px){.um-shell.card{padding:16px!important}.um-shell .rbac-group{padding:14px 16px!important}.um-shell .um-tabs button{padding:9px 12px!important}.um-shell .rbac-actions{flex-wrap:wrap}.um-shell .rbac-actions button{min-width:120px}}
+.um-shell .um-toolbar input,.um-shell .um-toolbar select{width:190px!important;flex:0 1 190px!important;min-height:44px}.um-shell .um-toolbar select{width:160px!important;flex-basis:160px!important}.um-shell .table-top svg,.um-shell .table-top .fc-dialog-icon{display:none!important}.um-shell .table-top h2{padding:0!important}.um-shell .um-panel{border-radius:0!important}.fincop-user-actions button{display:inline-flex!important;align-items:center;gap:6px}.fincop-user-actions button:disabled{opacity:.45;cursor:not-allowed}#permission-details{margin-top:18px;grid-column:1/-1}#permission-details summary{cursor:pointer;color:#087f4b;font-weight:600;padding:12px 0}#edit-permissions{border:0;padding:0;border-radius:0}#edit-permissions label{display:flex;justify-content:space-between;align-items:center;padding:9px 0;gap:12px}#userModal .modal-body{max-height:65vh;overflow:auto}#userModal .fc-dialog-icon{display:none!important}

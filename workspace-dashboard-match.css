@@ -1,0 +1,25 @@
+/* Financial Workspace matches the existing FINCOP dashboard's design language. */
+.dashboard-matched-workspace{max-width:none;padding:30px!important;background:transparent}
+.dashboard-matched-workspace .fp-hero{background:transparent;border:0;box-shadow:none;border-radius:0;min-height:0;margin:0 0 24px;padding:0;display:block}
+.dashboard-matched-workspace .fp-hero h1{font-size:27px;font-weight:500;color:inherit;margin:0 0 9px;line-height:1.3}
+.dashboard-matched-workspace .fp-hero .eyebrow{font-size:10px;font-weight:700;color:#118753;letter-spacing:1px;margin-bottom:13px}
+.dashboard-matched-workspace .fp-hero .muted{font-size:12px;color:#7d8b81;max-width:none}
+.dashboard-matched-workspace .fp-metrics{gap:16px;margin:0 0 20px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.dashboard-matched-workspace .fp-metric{border-radius:12px;border:1px solid #e3ebe5;box-shadow:0 8px 20px #0c3a1b08;padding:23px;min-height:155px;margin:0;align-items:flex-start}
+.dashboard-matched-workspace .fp-metric-icon{width:46px;height:46px;border-radius:8px;background:#e7f7ec!important;color:#07864c;font-size:23px;box-shadow:none}
+.dashboard-matched-workspace .fp-metric-icon.gold{background:#fff5d7!important;color:#bf950c}
+.dashboard-matched-workspace .fp-metric strong{font-size:clamp(20px,1.8vw,29px);color:#172b21}
+.dashboard-matched-workspace .fp-metric small{color:#778b7c;font-size:12px}
+.dashboard-matched-workspace .fp-metric-note{background:transparent;padding:0;color:#778b7c;font-size:11px}
+.dashboard-matched-workspace .fp-workspace-sections,.dashboard-matched-workspace .fp-right{gap:20px}
+.dashboard-matched-workspace .fin-panel{background:#fff;border:1px solid #e3ebe5;border-radius:12px;box-shadow:0 8px 20px #0c3a1b08;padding:26px;margin:0}
+.dashboard-matched-workspace .fp-section-heading h2,.dashboard-matched-workspace .fp-guidance h2{font-size:18px;font-weight:600;color:#19382a}
+.dashboard-matched-workspace .fp-add{background:#087f4b!important;border-radius:8px!important}
+.dashboard-matched-workspace .fp-table th{background:#f3f7f4;color:#365547;border-bottom:1px solid #dce8df;font-size:13px}
+.dashboard-matched-workspace .fp-table td{border-bottom:1px solid #edf1ee}
+.dashboard-matched-workspace .fp-chart{background:repeating-linear-gradient(to top,transparent 0,transparent 69px,#e9efea 70px,#e9efea 71px)}
+.dashboard-matched-workspace .fp-indicators>div{background:#f7faf8;border:1px solid #e3ebe5;border-radius:10px}
+.dashboard-matched-workspace .fp-indicators strong{color:#087f4b}
+.dashboard-matched-workspace .fp-guidance{margin-top:20px}
+@media(max-width:1250px){.dashboard-matched-workspace .fp-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.dashboard-matched-workspace{padding:18px!important}.dashboard-matched-workspace .fp-metrics{grid-template-columns:1fr}.dashboard-matched-workspace .fin-panel{padding:18px}.dashboard-matched-workspace .fp-metric{min-height:0}.dashboard-matched-workspace .fp-hero h1{font-size:24px}}

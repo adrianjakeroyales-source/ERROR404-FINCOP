@@ -1,0 +1,1 @@
+View report and Export: same 132 x 44 px dimensions; text reduced to 12 px; Export remains outlined on hover, focus, and click. Existing onclick handlers unchanged. Other system data connections unchanged.

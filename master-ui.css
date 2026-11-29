@@ -1,0 +1,24 @@
+/* Shared module controls; preserve primary and destructive action styles. */
+html body .main .content :is(.fr-tabs,.requests-tabs){display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:8px!important;padding:8px!important;height:auto!important;min-height:0!important;box-sizing:border-box!important;border:1px solid #dce8df!important;border-radius:10px!important;}
+html body .main .content :is(.fr-tabs,.requests-tabs)>:is(button,a){display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;flex:0 0 auto!important;min-height:40px!important;height:40px!important;margin:0!important;padding:0 16px!important;border-radius:8px!important;white-space:nowrap!important;background:#fff!important;color:#285441!important;border:1px solid #dce8df!important;box-shadow:none!important;}
+html body .main .content :is(.fr-tabs,.requests-tabs)>:is(button,a):is(.active,.selected,[aria-selected=true]){background:#e9f4ed!important;color:#087348!important;border-color:#b8d8c4!important;}
+html body .main .content :is(.fr-tabs,.requests-tabs)>:is(button,a):hover{border-color:#087348!important;}
+.master-icon{width:16px;height:16px;flex:0 0 16px;vertical-align:middle;color:inherit;display:inline-block;margin-right:6px;}
+.master-icon-label:is(button,a){align-items:center;justify-content:center;}
+.fr-tabs .master-icon,.requests-tabs .master-icon{margin-right:0;}
+html body .main .content :is(input,select,textarea):focus-visible{outline:2px solid #087348!important;outline-offset:1px;accent-color:#087348;}
+html body .main .content :is(input,select,textarea){accent-color:#087348;}
+html body .main .content :is(.fr-toolbar,.suite-actions) button.secondary:not(:disabled):hover{background:#eef5f0!important;color:#285441!important;}
+html body .main .content :is(.fr-toolbar,.suite-actions) button.secondary:not(:disabled):is(:active,:focus){background:#fff!important;color:#087348!important;border-color:#087348!important;}
+@media(max-width:600px){html body .main .content :is(.fr-tabs,.requests-tabs)>:is(button,a){white-space:normal!important;height:auto!important;min-height:40px!important;}}
+
+/* Match the three primary financial actions; one white plus icon. */
+html body .main .content .fincop-purpose-heading button:is(.fp-add,#setBudget,[onclick="addRecord()"]) {background:#087f4b!important;color:#fff!important;border:1px solid #087f4b!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;min-height:40px;border-radius:8px!important;}
+html body .main .content .fincop-purpose-heading button:is(.fp-add,#setBudget,[onclick="addRecord()"]) .master-icon {color:#fff!important;stroke:#fff!important;margin:0!important;opacity:1!important;}
+html body .main .content .fincop-purpose-heading button:is(.fp-add,#setBudget,[onclick="addRecord()"])::before {content:none!important;}
+html body .main .content .fincop-purpose-heading button:is(.fp-add,#setBudget,[onclick="addRecord()"]) :is(svg,path){stroke:currentColor!important;}
+html body .main .content .fincop-purpose-heading button:is(.fp-add,#setBudget,[onclick="addRecord()"]) :is(svg){color:#fff!important;}
+html body .main .content .fincop-purpose-heading button:is(.fp-add,#setBudget,[onclick="addRecord()"]) :is(svg){flex-shrink:0;}
+html body .main .content .fincop-purpose-heading button:is(.fp-add,#setBudget,[onclick="addRecord()"]) :is(svg){width:16px;height:16px;}
+html body .main .content .fincop-purpose-heading button:is(.fp-add,#setBudget,[onclick="addRecord()"]) :is(svg){vertical-align:middle;}
+html body .main .content .fincop-purpose-heading button:is(.fp-add,#setBudget,[onclick="addRecord()"]) :is(svg){fill:none;}

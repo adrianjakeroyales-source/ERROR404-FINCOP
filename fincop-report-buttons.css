@@ -1,0 +1,98 @@
+
+/* Reports page: consistent original action buttons; preserves existing onclick handlers */
+.fincop-report-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+.fincop-report-buttons > button {
+  box-sizing: border-box;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 116px;
+  min-height: 42px;
+  padding: 10px 16px;
+  margin: 0 !important;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color .18s ease, border-color .18s ease, color .18s ease;
+}
+.fincop-report-buttons > button:first-child {
+  background: #087348;
+  border: 1px solid #087348;
+  color: #fff;
+}
+.fincop-report-buttons > button.secondary {
+  background: #fff;
+  border: 1px solid #087348;
+  color: #087348;
+}
+.fincop-report-buttons > button:hover,
+.fincop-report-buttons > button.secondary:hover {
+  background: #065c39;
+  border-color: #065c39;
+  color: #fff;
+}
+.fincop-report-buttons > button:focus-visible {
+  outline: 3px solid rgba(8,115,72,.25);
+  outline-offset: 2px;
+}
+
+/* Equal-sized report-card actions */
+.fincop-report-buttons > button { width: 132px; min-width: 132px; height: 44px; min-height: 44px; flex: 0 0 132px; }
+/* Export is an outlined action like Print; no green fill on hover, focus, or click */
+.fincop-report-buttons > button.secondary,
+.fincop-report-buttons > button.secondary:hover,
+.fincop-report-buttons > button.secondary:active,
+.fincop-report-buttons > button.secondary:focus {
+  background: #fff !important;
+  border: 1px solid #087348 !important;
+  color: #087348 !important;
+}
+.fincop-report-buttons > button.secondary:hover { background: #f2f7f4 !important; }
+.fincop-report-buttons > button.secondary:focus-visible { outline: 2px solid #087348; outline-offset: 2px; }
+/* Modal Print and Export Report share the same outlined visual treatment */
+.fc-report-action.fc-outline,
+.fc-report-action.fc-outline:hover,
+.fc-report-action.fc-outline:active,
+.fc-report-action.fc-outline:focus {
+  background: #fff !important;
+  color: #087348 !important;
+  border: 1px solid #087348 !important;
+}
+.fc-report-action.fc-outline:hover { background: #f2f7f4 !important; }
+
+/* Final approved preview: smaller labels, identical button dimensions. */
+.fincop-report-buttons > button {
+  width: 132px !important;
+  min-width: 132px !important;
+  max-width: 132px !important;
+  height: 44px !important;
+  min-height: 44px !important;
+  max-height: 44px !important;
+  flex: 0 0 132px !important;
+  padding: 0 10px !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+}
+.fincop-report-buttons > button.secondary:hover,
+.fincop-report-buttons > button.secondary:focus,
+.fincop-report-buttons > button.secondary:active {
+  background: #fff !important;
+  color: #087348 !important;
+}
+
+/* Correct the oversized download icon and center the existing report actions. */
+.fincop-report-buttons > button { display:inline-flex !important; align-items:center !important; justify-content:center !important; gap:7px !important; vertical-align:middle; }
+.fincop-report-buttons > button.secondary .fincop-export-icon { display:block !important; position:static !important; flex:0 0 16px !important; width:16px !important; height:16px !important; min-width:16px !important; min-height:16px !important; max-width:16px !important; max-height:16px !important; margin:0 !important; padding:0 !important; transform:none !important; }
+.fincop-report-buttons > button.secondary > span { font-size:12px !important; font-weight:600 !important; line-height:1 !important; }
+.fincop-report-buttons > button.secondary::before, .fincop-report-buttons > button.secondary::after { content:none !important; display:none !important; }

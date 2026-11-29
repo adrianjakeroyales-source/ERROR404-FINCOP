@@ -1,0 +1,38 @@
+/* Financial Statements is the shared visual reference for the three financial lists. */
+html body .main .content .card.fr-card {padding:24px!important;overflow:visible!important;box-sizing:border-box!important;border-radius:14px!important;margin:0!important;}
+html body .main .content .fr-card > .fp-section-heading {display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 23px;padding:0;}
+html body .main .content .fr-card .fp-heading-with-icon {display:flex;align-items:center;gap:12px;margin:0!important;font-size:18px!important;font-weight:600;line-height:1.35;color:#19382a;}
+.fr-card .fp-heading-icon {display:inline-flex;align-items:center;justify-content:center;flex:0 0 40px;width:40px;height:40px;border-radius:12px;background:#e6f5ec;color:#087348;}
+.fr-card .fp-heading-icon svg {width:21px;height:21px;display:block;flex-shrink:0;}
+html body .main .content .fr-card > .fr-toolbar {padding:16px 0!important;margin:0!important;}
+html body .main .content .fr-card > .fr-toolbar > :is(button,.fc-export-wrap) {width:132px!important;min-width:132px!important;max-width:132px!important;flex:0 0 132px!important;}
+html body .main .content .fr-card > .fr-toolbar > .fc-export-wrap > button {background:#fff!important;color:#285441!important;border:1px solid #d1e2d8!important;}
+html body .main .content .fr-card > .fr-toolbar > .fc-export-wrap > button:hover {background:#eef5f0!important;}
+html body .main .content .fr-card > .fr-toolbar > .fc-export-wrap > button:is(:active,:focus:not(:focus-visible)) {background:#fff!important;color:#087348!important;border-color:#087348!important;box-shadow:none!important;}
+html body .main .content .fr-card > .fin-table-wrap {width:100%;max-width:100%;overflow-x:auto;}
+html body .main .content .fr-card .fin-table {width:100%;min-width:640px;border-collapse:collapse;}
+html body .main .content .fr-card .fin-table :is(th,td) {padding:12px;text-align:left;border-bottom:1px solid #edf1ee;}
+html body .main .content .fr-card .fin-table th {background:#f3f7f4;color:#365547;border-bottom:1px solid #dce8df;font-size:13px;}
+html body .main .content .fr-card .fin-table td:has(.fr-empty) {padding:12px!important;text-align:center!important;}
+html body .main .content .fr-card .fr-empty {min-height:240px;}
+html body .main .content .fr-card > .table-footer {padding:16px 20px 15px!important;}
+@media(max-width:760px){html body .main .content .card.fr-card{padding:12px!important;}}
+@media(max-width:600px){html body .main .content .fr-card > .fr-toolbar > :is(button,.fc-export-wrap){flex:1 1 132px!important;min-width:0!important;max-width:100%!important;}}
+
+/* Shared Export CSV interaction: pale green hover, white pressed state. */
+html body .main .content .fr-card > .fr-toolbar > button:not(:disabled):hover,
+html body .main .content .fr-card > .fr-toolbar > .fc-export-wrap > button:not(:disabled):hover {
+ background:#eef5f0!important;color:#285441!important;border-color:#d1e2d8!important;box-shadow:none!important;transform:none!important;filter:none!important;
+}
+html body .main .content .fr-card > .fr-toolbar > button:not(:disabled):is(:active,:focus:not(:focus-visible)),
+html body .main .content .fr-card > .fr-toolbar > .fc-export-wrap > button:not(:disabled):is(:active,:focus:not(:focus-visible)) {
+ background:#fff!important;color:#087348!important;border-color:#087348!important;box-shadow:none!important;transform:none!important;filter:none!important;
+}
+html body .main .content .fr-card > .fr-toolbar > button,
+html body .main .content .fr-card > .fr-toolbar > .fc-export-wrap > button {background:#fff!important;color:#285441!important;border:1px solid #d1e2d8!important;}
+/* Green focus for date/month fields, including modal fields. Native picker popup is browser controlled. */
+html body input:is([type="date"],[type="month"],[type="datetime-local"]) {accent-color:#087348;color-scheme:light;}
+html body input:is([type="date"],[type="month"],[type="datetime-local"]):is(:focus,:active,:focus-visible) {border-color:#087348!important;outline:2px solid transparent!important;box-shadow:0 0 0 3px rgba(8,115,72,.15)!important;background-color:#fff!important;}
+html body input:is([type="date"],[type="month"])::-webkit-calendar-picker-indicator {cursor:pointer;}
+html body input:is([type="date"],[type="month"])::-webkit-datetime-edit-fields-wrapper {accent-color:#087348;}
+html body .main .content :is(button,a,input,select,textarea):focus-visible {outline-color:#087348!important;}

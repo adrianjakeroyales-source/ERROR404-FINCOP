@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="alternate icon" type="image/x-icon" href="./favicon.ico">
+  <link rel="apple-touch-icon" href="./favicon.png">
+
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1.0" name="viewport"/>
+<title>Financial Reports | FINCOP</title>
+<link href="style.css" rel="stylesheet"/>
+<meta content="FINCOP Financial Performance System financial performance monitoring" name="description"/><link href="./formal-theme.css" rel="stylesheet"/><link href="./dashboard-unified.css" rel="stylesheet"/><link href="logout-modal-refined.css" rel="stylesheet"/><link href="my-account-refined.css" rel="stylesheet"/><link href="fincop-all-pages-dashboard.css" rel="stylesheet"/><link rel="stylesheet" href="./fincop-polished-ui.css"/><link rel="stylesheet" href="./fincop-modern-controls.css"/><link rel="stylesheet" href="fincop-report-controls-fix.css"/>
+<link rel="stylesheet" href="./fincop-focus-ratio-fix.css"/>
+<link rel="stylesheet" href="./fincop-unified-fields-register.css"/>
+<link rel="stylesheet" href="./fincop-search-refresh.css"/>
+<script src="./fincop-financial-model.js"></script><link rel="stylesheet" href="./fincop-report-buttons.css">
+<link rel="stylesheet" href="./fincop-connected.css"><script src="./fincop-connected-store.js"></script><link rel="stylesheet" href="master-ui.css">
+</head>
+<body>
+<!-- Sidebar: same navigation as the PDF -->
+<!-- SIDEBAR NAVIGATION -->
+<button aria-controls="fincoop-navigation" aria-expanded="false" class="mobile-nav-toggle" type="button">☰  Menu</button><aside class="sidebar">
+<div class="brand mmpc-brand"><span class="mmpc-brand-copy"><strong>Financial Performance Analysis &amp; Monitoring System</strong></span></div>
+<div class="side-label">
+    FINANCIAL MANAGEMENT
+   </div>
+<nav aria-label="Primary navigation" id="fincoop-navigation"><div class="nav-group"><div class="nav-heading">Overview</div><a href="dashboard.html">Dashboard</a></div><div class="nav-group"><div class="nav-heading">Financial operations</div><a href="financial-information.html">Financial Records</a><a href="research-workspace.html">Financial Statements</a><a href="expense-review.html">Expense Review</a></div><div class="nav-group"><div class="nav-heading">Analysis &amp; reporting</div><a href="financial-analysis.html">Financial Analysis</a><a href="performance-monitoring.html">Performance Monitoring</a><a aria-current="page" class="active" href="reports.html">Reports</a></div><div class="nav-group"><div class="nav-heading">Administration</div><a href="user-management.html">User Management</a><a href="audit-trail.html">Audit Trail</a><a href="settings.html">Settings</a></div></nav>
+<a class="logout" href="#" onclick="openModal('logoutModal');return false">
+    ⇥  Logout
+   </a>
+</aside>
+<div class="main">
+<!-- HEADER -->
+<header class="topbar">
+<div class="institution-heading institution-brand-2026">
+<div class="institution-title"><strong>Magarao Multi-Purpose Cooperative</strong></div>
+</div>
+<div class="top-actions">
+<input aria-label="Search financial records, reports and users" id="globalSearch" onkeydown="globalFind(event)" placeholder="Search records, reports, users..."/>
+<button aria-label="Open notifications" class="icon-button" onclick="openModal('notifications')"><svg aria-hidden="true" class="notification-bell" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path><path d="M10 21h4"></path></svg></button>
+<div class="user-menu" onclick="openModal('profileMenu')">
+<span class="avatar">
+       DS
+      </span>
+<div>
+<b>
+        Doris Y. Sena
+       </b>
+<small>
+        Manager ▾
+       </small>
+</div>
+</div>
+</div>
+</header><!-- MAIN CONTENT -->
+<main class="content fin-wrap fp-workspace dashboard-matched-workspace"><p class="eyebrow" data-financial-year>FINANCIAL YEAR 2026</p><div class="page-heading fincop-purpose-heading"><div><h1>Reports</h1><p class="muted">Generate and review cooperative financial reports.</p></div></div><div id="analysisApp"></div></main>
+<!-- FOOTER -->
+<footer>
+<span>
+     © 2026 FINCOP | Developed by ERROR 404
+    </span>
+<span>
+     Empowering Financial Transparency and Cooperative Growth
+    </span>
+</footer>
+</div>
+<!-- POP-UP WINDOW -->
+<div class="modal-bg" id="logoutModal">
+<div aria-labelledby="logout-title" aria-modal="true" class="modal" role="dialog">
+<div class="modal-head"><div class="logout-heading"><span aria-hidden="true" class="logout-heading-icon"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24"><path d="M10 17l5-5-5-5M15 12H3"></path><path d="M12 3h6a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-6"></path></svg></span><div><h2 id="logout-title">Logout Confirmation</h2><p class="logout-subtitle">Confirm your sign out</p></div></div><button aria-label="Close logout dialog" class="logout-close" onclick="closeModal('logoutModal')" type="button"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"></path></svg></button></div>
+<div class="modal-body" style="text-align:center;padding:45px">Are you sure you want to log out of FINCOP?</div>
+<div class="modal-foot">
+<button class="secondary" onclick="closeModal('logoutModal')">
+      Cancel
+     </button>
+<button class="danger" onclick="sessionStorage.removeItem('fincoopLogin');location.href='index.html'"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M10 17l5-5-5-5M15 12H3"></path><path d="M12 3h6a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-6"></path></svg> Logout</button>
+</div>
+</div>
+</div>
+<!-- POP-UP WINDOW -->
+<div class="modal-bg" id="notifications">
+<div class="modal">
+<div class="modal-head">
+<h2>
+      Notifications
+     </h2>
+<button aria-label="Close dialog" class="secondary" onclick="closeModal('notifications')">
+      ×
+     </button>
+</div>
+<div class="modal-body">
+<div class="alert-row">
+<b>
+       Q4 financial report is ready
+      </b>
+<small>
+       View related details
+      </small>
+</div>
+<div class="alert-row">
+<b>
+       Expense review requires attention
+      </b>
+<small>
+       View related details
+      </small>
+</div>
+<div class="alert-row">
+<b>
+       Treasury balance updated
+      </b>
+<small>
+       View related details
+      </small>
+</div>
+<div class="alert-row">
+<b>
+       New user account created
+      </b>
+<small>
+       View related details
+      </small>
+</div>
+</div>
+</div>
+</div>
+<!-- POP-UP WINDOW -->
+<div aria-labelledby="accountDialogTitle" aria-modal="true" class="modal-bg" id="profileMenu" role="dialog"><div class="modal account-modal"><div class="account-head"><span class="account-heading-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><circle cx="12" cy="8" r="4"></circle><path d="M4 21v-2a8 8 0 0 1 16 0v2"></path></svg></span><div class="account-heading-copy"><h2 id="accountDialogTitle">My Account</h2><p>Manage your profile and account preferences</p></div><button aria-label="Close My Account" class="account-close" onclick="closeModal('profileMenu')" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"></path></svg></button></div><div class="account-options"><a class="account-option" href="profile.html"><span class="account-option-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M15 20v-1a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v1"></path><circle cx="8.5" cy="7" r="4"></circle><path d="m16 11 5-5 2 2-5 5-3 1z"></path></svg></span><span class="account-option-copy"><strong>My Profile</strong><small>View and edit personal information</small></span><span class="account-chevron"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m9 18 6-6-6-6"></path></svg></span></a>
+<a class="account-option" href="settings.html"><span class="account-option-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"></path><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06-1.87 1.87-.06-.06A1.7 1.7 0 0 0 16 18.4a1.7 1.7 0 0 0-1 1.56V21h-6v-1.04a1.7 1.7 0 0 0-1-1.56 1.7 1.7 0 0 0-1.87.34l-.06.06-1.87-1.87.06-.06A1.7 1.7 0 0 0 4.6 15 1.7 1.7 0 0 0 3.04 14H2v-4h1.04A1.7 1.7 0 0 0 4.6 9a1.7 1.7 0 0 0-.34-1.87L4.2 7.07 6.07 5.2l.06.06A1.7 1.7 0 0 0 8 5.6 1.7 1.7 0 0 0 9 4.04V3h6v1.04a1.7 1.7 0 0 0 1 1.56 1.7 1.7 0 0 0 1.87-.34l.06-.06 1.87 1.87-.06.06A1.7 1.7 0 0 0 19.4 9a1.7 1.7 0 0 0 1.56 1H22v4h-1.04A1.7 1.7 0 0 0 19.4 15Z"></path></svg></span><span class="account-option-copy"><strong>Account Settings</strong><small>Manage account preferences</small></span><span class="account-chevron"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m9 18 6-6-6-6"></path></svg></span></a>
+<a class="account-option" href="settings.html#security"><span class="account-option-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path><path d="m9 12 2 2 4-4"></path></svg></span><span class="account-option-copy"><strong>Security Settings</strong><small>Manage account security</small></span><span class="account-chevron"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m9 18 6-6-6-6"></path></svg></span></a></div></div></div>
+<!-- JAVASCRIPT FUNCTIONS -->
+<script>
+   function openModal(id){document.getElementById(id).classList.add('show')}function closeModal(id){document.getElementById(id).classList.remove('show')}function globalFind(e){if(e.key==='Enter'){location.href='financial-information.html?search='+encodeURIComponent(e.target.value)}}
+  </script>
+<!-- JAVASCRIPT FUNCTIONS -->
+
+<script defer="True" src="ux-enhancements.js"></script><script src="./formal-icons.js" type="module"></script><script defer="" src="./fincop-shared-preferences.js"></script>
+<link rel="stylesheet" href="./notifications-refined.css"><script defer src="./notifications-refined.js"></script>
+<script defer src="./fincop-polished-ui.js"></script><script defer src="./fincop-modern-controls.js"></script><script defer src="./fincop-role-auth.js"></script><link rel="stylesheet" href="./fincop-role-auth.css"><link rel="stylesheet" href="./financial-records-redesign.css"><link rel="stylesheet" href="./fincop-three-module-layout.css"><link rel="stylesheet" href="./analysis-suite.css"><script defer src="./financial-summary.js"></script><script defer src="./analysis-suite.js"></script><script src="master-ui.js"></script>
+<link rel="stylesheet" href="./search-background-focus.css">
+<link rel="stylesheet" href="./role-permissions.css"><script defer src="./role-permissions.js"></script></body>
+</html>

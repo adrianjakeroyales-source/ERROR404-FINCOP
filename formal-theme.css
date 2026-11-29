@@ -1,0 +1,168 @@
+/* FINCOOP | Professional cooperative financial design system */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--ink:#172e28;--muted:#71817b;--forest:#103f32;--forest-dark:#0b3027;--accent:#c8a766;--line:#e2e9e5;--surface:#fff;--canvas:#f5f7f6;--shadow:0 8px 28px rgba(21,51,40,.045)}
+body{font-family:'DM Sans',Arial,sans-serif;background:var(--canvas);color:var(--ink);font-size:14px;line-height:1.55}
+h1,h2,h3,h4,.brand,.kpi strong{font-family:Manrope,'DM Sans',sans-serif;letter-spacing:-.035em}
+a{color:#17664d}a:hover{color:#0c4432}
+.sidebar{width:252px;background:linear-gradient(160deg,#103d31,#0b2d26);padding:26px 15px 18px;border-right:1px solid rgba(255,255,255,.08);box-shadow:8px 0 32px rgba(6,34,25,.055)}
+.brand{font-size:20px;letter-spacing:.015em;padding:10px 13px 25px;line-height:1.45}.brand small{color:#d4b879;font-size:10px;letter-spacing:.23em}
+.side-label,.nav-heading{text-transform:uppercase;letter-spacing:.12em;font-size:10px!important;font-weight:700;color:#9ab4a8!important}
+.nav-group{margin-bottom:13px!important}.nav-heading{padding:13px 13px 7px!important}
+.sidebar a{display:flex;align-items:center;gap:12px;border-radius:9px;padding:11px 12px;font-size:12.5px;font-weight:500;margin:3px 0;color:#d0ded6;transition:background .18s,color .18s,transform .18s}
+.sidebar a:hover{background:rgba(255,255,255,.09);color:white;transform:translateX(2px)}.sidebar a.active{background:#225944!important;border-left:0!important;color:#fff;box-shadow:inset 3px 0 #d4b879;font-weight:700}
+.nav-icon{width:17px;height:17px;flex-shrink:0;stroke-width:1.8;opacity:.9}.sidebar a.active .nav-icon{color:#ead3a0}
+.main{margin-left:252px}.topbar{background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);box-shadow:none;min-height:82px;padding:18px 32px}.topbar strong{font-family:Manrope,sans-serif;font-size:14px;letter-spacing:-.02em}.topbar small{color:var(--muted)}
+.content{padding:28px 32px 60px;max-width:1600px;margin:auto}.ux-breadcrumb{padding:15px 32px 0!important;color:#7a8b83;font-size:12px}.ux-breadcrumb a{color:#667d70}
+.eyebrow{color:#7d906f;letter-spacing:.13em;font-weight:700;font-size:10px}.page-heading{margin-bottom:23px}h1{font-size:29px;font-weight:800;color:#183a2e}h2{color:#183a2e}p.muted,.muted{color:var(--muted)}
+.card,.panel,.stat-card,.kpi{background:#fff;border:1px solid var(--line)!important;border-radius:14px!important;box-shadow:var(--shadow)!important;transition:box-shadow .2s,transform .2s}.card:hover,.kpi:hover{box-shadow:0 12px 34px rgba(18,58,41,.075)!important}
+.kpi{position:relative;overflow:hidden;padding:23px!important}.kpi:before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#27674d,#c9af76)}.kpi strong{font-size:clamp(20px,2.1vw,29px);font-weight:800;color:#143f30}.kpi p{color:#667e73;font-weight:600}.symbol{display:inline-flex;align-items:center;justify-content:center;background:#edf5f0!important;color:#20664c!important;border-radius:11px!important;width:42px;height:42px;font-size:19px}
+button,.btn{border-radius:9px!important;background:#176449;color:#fff;font-weight:600;min-height:39px;transition:background .18s,transform .18s,box-shadow .18s}button:hover,.btn:hover{background:#0d4b36;box-shadow:0 5px 14px rgba(18,84,56,.12)}button:active{transform:translateY(1px)}button.secondary,.secondary{background:#fff;color:#225844;border:1px solid #d8e4dd}
+input,select,textarea{border:1px solid #d8e3dd;border-radius:9px!important;background:#fff;color:#19382c;transition:border-color .2s,box-shadow .2s}input:focus,select:focus,textarea:focus{outline:0;border-color:#2a8060;box-shadow:0 0 0 3px rgba(32,116,82,.11)}
+:focus-visible{outline:3px solid #d0ad68!important;outline-offset:2px}table{border-collapse:collapse}th{background:#f5f8f6!important;color:#526c5e!important;font-weight:700!important;letter-spacing:.02em}td,th{border-bottom:1px solid #edf1ee!important}tr:hover td{background:#fbfcfb}
+.icon-button{display:inline-flex;align-items:center;justify-content:center}.top-actions input{border-radius:9px!important}.avatar{background:#dbeae0!important;color:#1b5d45!important;font-weight:800}
+.mobile-nav-toggle{background:#174e3b!important;border-radius:8px!important}
+@media(max-width:900px){.main{margin-left:0}.content{padding:22px 17px 42px}.topbar{padding:14px 18px}.ux-breadcrumb{padding:12px 18px 0!important}.sidebar{width:252px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}}
+
+
+/* Official MMPC visual identity, drawn from the supplied cooperative seal */
+:root{--ink:#17382b;--forest:#07533b;--forest-dark:#063d30;--accent:#f0bf38;--canvas:#f7f9f5;--line:#e1e9dd}
+.sidebar{background:linear-gradient(165deg,#07533b 0%,#053b30 100%)}
+.sidebar a.active{background:#16674b!important;box-shadow:inset 3px 0 #f0c33d}
+.sidebar a.active .nav-icon,.brand small{color:#f4d768}
+.mmpc-brand{display:flex;align-items:center;gap:12px;min-width:0;padding:8px 10px 22px!important;letter-spacing:normal}
+.mmpc-brand-logo{display:block;flex:none;width:55px;height:55px;object-fit:contain;border-radius:50%;background:#fff;border:2px solid rgba(255,255,255,.8);box-shadow:0 3px 12px rgba(0,0,0,.12)}
+.mmpc-brand-copy{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.mmpc-brand-copy strong{font-size:18px;color:#fff;font-weight:800;letter-spacing:.015em}
+.mmpc-brand-copy small{display:block;margin-top:5px;font-size:10px;font-weight:800;letter-spacing:.18em}
+.login-left .mmpc-brand{padding:0!important;gap:16px;align-items:center}
+.login-left .mmpc-brand-logo{width:90px;height:90px;border:3px solid #fff}
+.login-left .mmpc-brand-copy strong{font-size:29px}
+.login-left .mmpc-brand-copy small{font-size:13px}
+.login-left{background:linear-gradient(145deg,#07533b,#063b30)!important}
+button,.btn{background:#096347}
+button:hover,.btn:hover{background:#064a36}
+.kpi:before{background:linear-gradient(90deg,#0a6948,#f0c33d)}
+:focus-visible{outline-color:#f0bf38!important}
+@media(max-width:420px){.mmpc-brand-logo{width:46px;height:46px}.mmpc-brand-copy strong{font-size:16px}.login-left .mmpc-brand-logo{width:68px;height:68px}}
+
+/* Research-aligned MMPC identity and notification icon */
+.mmpc-brand-copy strong {font-size:1.05rem;letter-spacing:.06em;}
+.mmpc-brand-copy small {font-size:.68rem;line-height:1.35;letter-spacing:0;max-width:165px;display:block;}
+.notification-bell {width:21px;height:21px;display:block;}
+.icon-button[aria-label="Open notifications"] {display:inline-flex;align-items:center;justify-content:center;min-width:40px;min-height:40px;}
+.icon-button[aria-label="Open notifications"]:focus-visible {outline:3px solid #e6b62d;outline-offset:3px;}
+
+
+/* 2026 dashboard layout and interaction corrections */
+button,.btn,.sidebar a,.card,.kpi{transition:background-color .14s ease,border-color .14s ease,color .14s ease!important;animation:none!important}
+button:hover,.btn:hover,.sidebar a:hover,.card:hover,.kpi:hover{transform:none!important;box-shadow:none!important}
+button:active,.btn:active{transform:none!important}
+.kpi-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important}
+.kpi-grid > *{min-width:0!important}
+.kpi{padding:18px 20px!important;min-height:154px!important;overflow:visible!important}
+.kpi strong{display:block;font-size:clamp(17px,2vw,26px)!important;line-height:1.28!important;white-space:normal!important;overflow-wrap:anywhere!important;word-break:normal!important;letter-spacing:-.035em!important}
+.kpi p{font-size:12px!important;line-height:1.4!important}
+.dashboard-grid{grid-template-columns:minmax(0,1.65fr) minmax(260px,1fr)!important;align-items:start!important}
+.dashboard-grid > .card{min-width:0!important}
+.dashboard-grid .ratios{grid-row:auto!important;grid-column:auto!important;align-self:start!important;padding:18px 20px!important}
+.ratios .card-header{margin-bottom:8px!important}
+.ratios .ratio-line{padding:10px 0!important;gap:12px!important;min-height:0!important}
+.ratios .ratio-line span{font-size:12px!important;line-height:1.3!important}
+.ratios .ratio-line small{font-size:10px!important}
+.ratios .ratio-line b{font-size:14px!important;white-space:nowrap!important}
+.bars{height:220px!important;min-height:220px!important;box-sizing:border-box!important;display:flex!important;justify-content:space-around!important;align-items:flex-end!important;gap:12px!important;padding:18px 16px 0!important;overflow:visible!important;border-bottom:1px solid #e2e9e5}
+.bar-pair{display:flex!important;align-items:flex-end!important;justify-content:center!important;gap:9px!important;flex:1 1 0!important;height:100%!important;min-width:0!important}
+.bar-pair i{display:block!important;flex:0 1 32px!important;max-width:32px!important;min-width:12px!important;box-sizing:border-box!important;border-radius:5px 5px 0 0!important;position:relative!important;opacity:1!important;transform:none!important}
+.chart{max-width:100%;overflow:visible}
+@media(max-width:1100px){.kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.dashboard-grid{grid-template-columns:minmax(0,1fr)!important}}
+@media(max-width:560px){.kpi-grid{grid-template-columns:minmax(0,1fr)!important}.kpi strong{font-size:23px!important}.dashboard-grid .card{padding:16px!important}.bars{gap:6px!important;padding-left:4px!important;padding-right:4px!important}}
+
+/* Development team credit */
+.developer-credit { margin: 20px 0 24px; }
+.developer-credit h2 { margin-bottom: 8px; }
+.developer-credit p { line-height: 1.6; }
+
+
+/* FINCOP + MMPC dual-brand identity */
+.brand-logo-pair{display:flex;align-items:center;gap:6px;flex:none;min-width:0}
+.brand-logo-pair .mmpc-brand-logo{width:43px;height:43px;object-fit:contain;aspect-ratio:1;border-radius:50%;background:#fff;border:1px solid rgba(255,255,255,.65);padding:2px;box-sizing:border-box}
+.mmpc-brand{gap:10px!important}
+.mmpc-brand-copy strong{font-size:17px!important;letter-spacing:.02em!important}
+.mmpc-brand-copy small{font-size:10px!important;letter-spacing:0!important;max-width:132px}
+.login-left .brand-logo-pair{gap:10px}
+.login-left .brand-logo-pair .mmpc-brand-logo{width:75px;height:75px;padding:3px}
+.login-left .mmpc-brand-copy strong{font-size:26px!important}
+.login-left .mmpc-brand-copy small{font-size:12px!important;max-width:210px}
+.institution-heading{display:flex;align-items:center;gap:12px;min-width:0}
+.institution-logos{display:flex;align-items:center;gap:6px;flex:none}
+.institution-logos img{display:block;width:38px;height:38px;object-fit:contain;border-radius:50%;background:#fff;border:1px solid #d9e5d9;padding:2px;box-sizing:border-box}
+.institution-title{display:flex;flex-direction:column;gap:3px;min-width:0}
+.institution-title strong{display:block;line-height:1.25}
+.institution-title small{display:block;line-height:1.35}
+@media(max-width:650px){.institution-heading{gap:8px}.institution-logos{gap:3px}.institution-logos img{width:30px;height:30px}.institution-title strong{font-size:12px!important}.institution-title small{font-size:10px!important}.brand-logo-pair .mmpc-brand-logo{width:39px;height:39px}.login-left .brand-logo-pair .mmpc-brand-logo{width:59px;height:59px}}
+
+/* One official logo per heading: MMPC for cooperative, FINCOP for system. */
+.institution-heading .institution-title{display:flex;flex-direction:column;gap:6px;min-width:0}
+.institution-title-row{display:flex;align-items:center;gap:10px;min-width:0}
+.institution-title-row img{display:block;flex:none;width:35px;height:35px;object-fit:contain;border-radius:50%;background:#fff;border:1px solid #d9e5d9;padding:2px;box-sizing:border-box}
+.institution-title-row strong,.institution-title-row small{min-width:0;overflow-wrap:anywhere}
+.institution-title-row strong{font-size:15px;line-height:1.25}
+.institution-title-row small{font-size:12px;line-height:1.35;font-weight:600}
+.mmpc-brand>.fincop-system-logo{flex:none;object-fit:contain;border-radius:50%;background:#fff}
+@media(max-width:650px){.institution-title-row{gap:7px}.institution-title-row img{width:28px;height:28px}.institution-title-row strong{font-size:12px}.institution-title-row small{font-size:10px}}
+
+/* 2026 header refresh — clear institution hierarchy and administrator identity */
+.topbar{position:relative;display:flex;align-items:center;justify-content:space-between;gap:22px;min-height:94px;padding:17px clamp(18px,2.4vw,36px)!important;background:#fff!important;border-bottom:1px solid #dce8df!important;box-shadow:0 3px 14px rgba(9,60,39,.035)!important}
+.institution-heading{display:flex;flex:1 1 390px;min-width:0;max-width:760px;padding-left:17px;border-left:4px solid #d6aa42}
+.institution-title{gap:5px!important;min-width:0}
+.institution-title-row{display:block!important;min-width:0}
+.institution-title-row strong{display:block;font-family:Manrope,'DM Sans',sans-serif!important;font-size:clamp(15px,1.45vw,19px)!important;font-weight:800!important;line-height:1.35!important;letter-spacing:-.025em!important;color:#104934!important;overflow-wrap:normal!important}
+.institution-title-row small{display:block;margin:0!important;font-size:clamp(11px,1vw,13px)!important;line-height:1.4!important;font-weight:600!important;letter-spacing:0!important;color:#627b6e!important;overflow-wrap:normal!important}
+.top-actions{display:flex;align-items:center;justify-content:flex-end;gap:12px;min-width:0;flex:0 1 auto}
+.top-actions input{width:clamp(145px,16vw,240px)!important;min-width:0;height:43px;padding:10px 13px!important;background:#f8faf8!important;border:1px solid #e0e9e3!important;border-radius:10px!important;font-size:12px!important}
+.top-actions .icon-button{width:43px;height:43px;min-width:43px;min-height:43px;padding:0!important;background:#f8faf8!important;color:#1b6045!important;border:1px solid #e0e9e3!important;border-radius:11px!important;box-shadow:none!important}
+.top-actions .icon-button:hover{background:#eaf3ed!important;transform:none!important}
+.top-actions .user-menu{display:flex;align-items:center;gap:11px;padding:7px 12px 7px 7px;min-width:0;border:1px solid #dce8df;border-radius:12px;background:#f7faf8;box-shadow:none;transition:background .15s,border-color .15s;cursor:pointer}
+.top-actions .user-menu:hover{background:#edf5ef;border-color:#bed7c6}
+.top-actions .user-menu .avatar{display:grid;place-items:center;flex:0 0 43px;width:43px;height:43px;border-radius:11px;background:#155e43!important;color:#fff!important;font-family:Manrope,sans-serif;font-size:14px;font-weight:800;letter-spacing:.03em}
+.top-actions .user-menu>div{min-width:0;display:flex;flex-direction:column;gap:3px}
+.top-actions .user-menu b{display:block;font-size:12.5px;line-height:1.2;color:#193e30;white-space:nowrap;font-weight:800}
+.top-actions .user-menu small{display:block;margin:0;font-size:11px;line-height:1.2;color:#647e70;white-space:nowrap;font-weight:600}
+@media(max-width:1200px){.top-actions input{display:none!important}}
+@media(max-width:720px){.topbar{gap:12px;min-height:83px;padding:13px 15px!important}.institution-heading{flex:1 1 auto;padding-left:11px;border-left-width:3px}.institution-title-row strong{font-size:13px!important}.institution-title-row small{font-size:10px!important}.top-actions{gap:7px}.top-actions .icon-button{width:38px;height:38px;min-width:38px;min-height:38px}.top-actions .user-menu{padding:5px;gap:0}.top-actions .user-menu .avatar{width:37px;height:37px;flex-basis:37px;font-size:12px}.top-actions .user-menu>div{display:none}}
+@media(max-width:420px){.topbar{gap:8px;padding:11px 10px!important}.institution-heading{padding-left:9px}.institution-title-row strong{font-size:12px!important}.institution-title-row small{font-size:9px!important}.top-actions .icon-button{width:35px;height:35px;min-width:35px;min-height:35px}.top-actions .user-menu .avatar{width:33px;height:33px;flex-basis:33px}}
+
+/* MMPC 2026 research-aligned, single-title header */
+.topbar { background: #fff; border-bottom: 1px solid #e6ebe8; box-shadow: 0 4px 18px rgba(12,57,36,.07); gap: 18px; min-height: 94px; padding: 14px 24px; }
+.institution-brand-2026 { display:flex; align-items:center; gap:14px; min-width:0; flex:1 1 auto; }
+.institution-brand-2026 .institution-seal { display:block; width:64px; height:64px; flex:0 0 64px; object-fit:contain; border-radius:50%; background:#fff; }
+.institution-brand-2026 .institution-gold-rule { display:block; height:48px; width:3px; flex:0 0 3px; border-radius:5px; background:#d4a52b; }
+.institution-brand-2026 .institution-title { min-width:0; }
+.institution-brand-2026 .institution-title strong { color:#124b35; font-size:clamp(16px,1.65vw,25px); font-weight:750; line-height:1.25; display:block; letter-spacing:-.02em; }
+.topbar .top-actions { display:flex; align-items:center; gap:12px; flex-shrink:0; }
+.topbar .user-menu { display:flex; align-items:center; gap:10px; padding:7px 12px; border:1px solid #c7dbcf; border-radius:999px; background:#fff; cursor:pointer; }
+.topbar .user-menu .avatar { width:42px; height:42px; min-width:42px; border-radius:50%; background:#124b35; color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; }
+.topbar .user-menu b { color:#19352a; white-space:nowrap; }
+.topbar .user-menu small { color:#667b70; display:block; }
+@media (max-width: 900px) { .topbar { flex-wrap:wrap; padding:12px 16px; } .institution-brand-2026 .institution-seal { width:50px; height:50px; flex-basis:50px; } .institution-brand-2026 .institution-gold-rule { height:38px; } .topbar .top-actions { width:100%; justify-content:flex-end; } }
+@media (max-width: 520px) { .topbar { gap:10px; } .institution-brand-2026 { gap:9px; } .institution-brand-2026 .institution-seal { width:44px; height:44px; flex-basis:44px; } .institution-brand-2026 .institution-title strong { font-size:15px; } .topbar .top-actions { gap:8px; } .topbar .user-menu { padding:5px 8px; } .topbar .user-menu .avatar { width:34px; height:34px; min-width:34px; } .topbar .user-menu b { font-size:12px; } .topbar .user-menu small { font-size:11px; } }
+
+/* 2026 clean text-only cooperative header: no seal or decorative divider */
+.institution-brand-2026 .institution-seal, .institution-brand-2026 .institution-gold-rule { display:none!important; }
+.institution-brand-2026 { gap:0; }
+.institution-heading.institution-brand-2026 { border-left:0!important; padding-left:0!important; }
+
+/* FINCOP Financial Information: accessible record action icons */
+.record-actions { display:flex; align-items:center; gap:8px; white-space:nowrap; }
+.record-action { display:inline-flex; align-items:center; justify-content:center; width:36px; height:36px; min-width:36px; padding:0; border:1px solid transparent; border-radius:9px; cursor:pointer; transition:background-color .15s ease, border-color .15s ease; box-shadow:none; }
+.record-action svg { width:18px; height:18px; flex:none; }
+.record-action--view { color:#15803d; background:#eaf7ee; }
+.record-action--view:hover { background:#d5efdd; border-color:#a3d9b4; }
+.record-action--edit { color:#2563eb; background:#edf3ff; }
+.record-action--edit:hover { background:#dbe9ff; border-color:#b8d0ff; }
+.record-action--delete { color:#dc2626; background:#fff0f0; }
+.record-action--delete:hover { background:#ffe0e0; border-color:#ffc2c2; }
+.record-action:focus-visible { outline:3px solid #d4a52b; outline-offset:2px; }
+@media (max-width:600px) { .record-actions { gap:5px; } .record-action { width:34px; height:34px; min-width:34px; } }
+@media (prefers-reduced-motion:reduce) { .record-action { transition:none; } }

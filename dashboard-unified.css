@@ -1,0 +1,194 @@
+/* FINCOP unified dashboard design — applied to every authenticated page.
+   Keeps the original page functionality and layout semantics. */
+:root{--f-green:#0c6546;--f-deep:#123d30;--f-gold:#c9a84b;--f-bg:#f5f8f6;--f-line:#e2ebe5;--f-text:#193b2d;--f-muted:#6e8076;--f-shadow:0 8px 24px rgba(15,59,36,.055)}
+html{scroll-behavior:smooth}body{background:var(--f-bg);color:var(--f-text)}
+.main{min-width:0;min-height:100vh;background:var(--f-bg)}
+.main .content{max-width:1640px;width:100%;box-sizing:border-box;padding:34px clamp(20px,3vw,48px) 70px;margin:0 auto}
+.main .content>*{min-width:0}
+.main .content .eyebrow{color:var(--f-green);font-weight:800;letter-spacing:.1em}
+.main .content h1{color:#193b2d;line-height:1.2;letter-spacing:-.035em}
+.main .content h2,.main .content h3{color:#204735;line-height:1.3}
+.main .content .page-heading{margin-bottom:28px;gap:16px;align-items:center}
+.main .content .muted,.main .content .fin-muted{color:var(--f-muted)}
+.main .content .card,.main .content .panel,.main .content .stat-card,.main .content .kpi,.main .content .fin-panel{border:1px solid var(--f-line)!important;background:#fff;border-radius:14px!important;box-shadow:var(--f-shadow)!important;min-width:0}
+.main .content .card,.main .content .panel{padding:clamp(18px,2.2vw,28px)}
+.main .content .kpi{padding:24px!important}
+.main .content .kpi strong{overflow-wrap:anywhere}
+.main .content .kpi-grid{gap:20px!important;margin-bottom:28px}
+.main .content .dashboard-grid{gap:24px!important}
+.main .content .dashboard-grid>*{min-width:0}
+.main .content table{width:100%;border-collapse:collapse}
+.main .content th{background:#f2f7f3;color:#365a45;font-size:12px;font-weight:800;text-align:left;white-space:nowrap}
+.main .content td{color:#344b3d;font-size:13px}
+.main .content th,.main .content td{padding:13px 14px;border-bottom:1px solid #e9efeb}
+.main .content tr:hover td{background:#f8fbf9}
+.main .content .table-wrap,.main .content .fin-table-wrap,.main .content .table-container{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain}
+.main .content button,.main .content select,.main .content input,.main .content textarea{font:inherit}
+.main .content button{cursor:pointer;transition:background .16s,box-shadow .16s,transform .16s}
+.main .content button:hover:not(:disabled){filter:brightness(.97)}
+.main .content button:focus-visible,.main .content a:focus-visible,.main .content input:focus-visible,.main .content select:focus-visible{outline:3px solid #087348;outline-offset:3px}
+.main .content input,.main .content select,.main .content textarea{max-width:100%;box-sizing:border-box;border-radius:9px;border-color:#d6e3da}
+.main .content .tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.main .content .ratio-cards{gap:20px}
+.main .content .fin-note{margin:20px 0 26px}
+.main .content .fp-metrics{gap:20px;margin-bottom:28px}
+.main .content .fp-workspace-sections,.main .content .fp-right{gap:26px}
+.main .content .fp-workspace-sections .fin-panel{padding:clamp(20px,2.5vw,32px)!important}
+.main .content .fp-section-heading{gap:16px;flex-wrap:wrap}
+.main .content .fp-table th,.main .content .fp-table td{padding:16px 14px}
+.main .content .fp-chart{min-height:290px}
+.main .content .fp-guidance{margin-top:26px}
+.main .content .fp-indicators{gap:16px}
+.main .content .fp-indicators>div{padding:20px}
+.main footer, .main+footer{line-height:1.7}
+@media(min-width:1300px){.main .content .fp-chart{min-height:330px}}
+@media(max-width:1000px){.main .content{padding:26px 22px 56px}.main .content .dashboard-grid{grid-template-columns:minmax(0,1fr)!important}.main .content .fp-workspace-sections{display:grid;grid-template-columns:minmax(0,1fr)}}
+@media(max-width:650px){.main .content{padding:22px 15px 48px}.main .content .card,.main .content .panel{padding:17px}.main .content .kpi-grid,.main .content .fp-metrics{grid-template-columns:minmax(0,1fr)!important;gap:14px!important}.main .content .fp-indicators{grid-template-columns:minmax(0,1fr)!important}.main .content th,.main .content td{padding:11px 10px}.main .content .fp-chart{min-height:250px}.main .content .page-heading{align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.main .content button{transition:none}}
+
+/* Center Financial Information action icons inside their colored buttons. */
+.main .content .record-actions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  vertical-align: middle;
+}
+.main .content .record-actions .record-action {
+  box-sizing: border-box;
+  display: grid !important;
+  place-items: center !important;
+  flex: 0 0 40px;
+  width: 40px !important;
+  min-width: 40px !important;
+  height: 40px !important;
+  min-height: 40px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  line-height: 0 !important;
+  text-align: center !important;
+  vertical-align: middle;
+  border-radius: 10px;
+}
+.main .content .record-actions .record-action > svg {
+  display: block !important;
+  position: static !important;
+  width: 19px !important;
+  height: 19px !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  transform: none !important;
+  flex: none;
+}
+@media (max-width: 600px) {
+  .main .content .record-actions { gap: 7px; }
+  .main .content .record-actions .record-action {
+    flex-basis: 38px;
+    width: 38px !important;
+    min-width: 38px !important;
+    height: 38px !important;
+    min-height: 38px !important;
+  }
+}
+
+/* Slightly larger global search in the top navigation across all pages. */
+.topbar .top-actions #globalSearch,
+.top-actions input#globalSearch {
+  box-sizing: border-box;
+  width: clamp(265px, 25vw, 340px);
+  max-width: 100%;
+  min-height: 43px;
+  padding: 11px 15px;
+  font-size: 13px;
+  line-height: 1.4;
+  border-radius: 10px;
+}
+@media (max-width: 1100px) and (min-width: 701px) {
+  .top-actions input#globalSearch { width: 235px; }
+}
+
+/* FINAL OVERRIDE: center action glyphs reliably while retaining enlarged top search. */
+body .main .content .record-actions,
+body .main .content td .record-actions {
+  display: inline-flex !important;
+  flex-flow: row nowrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 9px !important;
+  width: max-content;
+  white-space: nowrap;
+}
+body .main .content .record-actions > button.record-action {
+  appearance: none;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 40px !important;
+  width: 40px !important;
+  height: 40px !important;
+  min-width: 40px !important;
+  min-height: 40px !important;
+  max-width: 40px !important;
+  max-height: 40px !important;
+  box-sizing: border-box !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  line-height: 1 !important;
+  text-indent: 0 !important;
+  border-radius: 10px !important;
+  position: relative;
+  vertical-align: middle;
+}
+body .main .content .record-actions > button.record-action > svg {
+  display: block !important;
+  position: static !important;
+  flex: 0 0 19px !important;
+  width: 19px !important;
+  height: 19px !important;
+  min-width: 19px !important;
+  min-height: 19px !important;
+  max-width: 19px !important;
+  max-height: 19px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  transform: none !important;
+  inset: auto !important;
+  vertical-align: middle;
+}
+@media (max-width: 600px) {
+  body .main .content .record-actions > button.record-action {
+    flex-basis: 38px !important;
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    min-height: 38px !important;
+    max-width: 38px !important;
+    max-height: 38px !important;
+  }
+}
+
+/* Header profile: remove the oblong/pill container across FINCOP pages. */
+.topbar .top-actions .user-menu,
+.top-actions .user-menu {
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  outline: none;
+  padding: 4px 0 !important;
+  gap: 10px !important;
+}
+.topbar .top-actions .user-menu:hover,
+.top-actions .user-menu:hover {
+  background: transparent !important;
+  border-color: transparent !important;
+}
+.topbar .top-actions .user-menu .avatar,
+.top-actions .user-menu .avatar {
+  border-radius: 50% !important;
+}
+.topbar .top-actions .user-menu:focus-visible {
+  outline: 2px solid #155e43;
+  outline-offset: 4px;
+  border-radius: 5px !important;
+}

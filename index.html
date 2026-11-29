@@ -1,1 +1,88 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FINCOOP MAGARAO</title></head><body><main id="app"></main><script type="module" src="/src.js"></script></body></html>
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="alternate icon" type="image/x-icon" href="./favicon.ico">
+  <link rel="apple-touch-icon" href="./favicon.png">
+
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1.0" name="viewport"/>
+<title>Sign In | FINCOP</title>
+<link href="style.css" rel="stylesheet"/>
+<link href="./formal-theme.css" rel="stylesheet"/><link href="login-logo-panel.css" rel="stylesheet"/><link href="login-refined.css" rel="stylesheet"/><link href="forgot-password-refined.css" rel="stylesheet"/><link rel="stylesheet" href="./fincop-polished-ui.css"/><link rel="stylesheet" href="./fincop-modern-controls.css"/><link rel="stylesheet" href="fincop-report-controls-fix.css"/>
+<link rel="stylesheet" href="./fincop-focus-ratio-fix.css"/>
+<link rel="stylesheet" href="./fincop-unified-fields-register.css"/>
+<link rel="stylesheet" href="./fincop-search-refresh.css"/>
+<link rel="stylesheet" href="./fincop-icon-input-alignment-fix.css"/>
+<link rel="stylesheet" href="./fincop-connected.css"><script src="./fincop-connected-store.js"></script><link rel="stylesheet" href="./password-visibility.css">
+</head>
+<body>
+<div class="login">
+<section class="login-left"><div class="login-brand-visual"><img alt="FINCOP financial performance emblem" class="login-feature-logo" src="assets/fincop-login-emblem.png"/><p class="login-feature-tagline">Empowering Financial Transparency and Cooperative Growth</p></div></section>
+<section class="login-right">
+<div class="login-form">
+<h1>
+      Welcome back!
+     </h1>
+<p class="muted">
+      Please enter your credentials to access the FINCOP financial management system.
+     </p>
+<form class="fincop-signin-form" onsubmit="login(event)">
+<label>
+       Username
+      </label>
+<input autocomplete="username" id="username" name="username" placeholder="Enter your username" required=""/>
+<label>
+       Password
+      </label>
+<input autocomplete="current-password" id="password" name="password" placeholder="Enter your password" required="" type="password"/>
+<div class="row fc-login-options">
+<label style="font-weight:normal">
+<input style="width:auto;margin:0" type="checkbox"/>
+        Remember me
+       </label>
+<a href="#" onclick="openForgot();return false">
+        Forgot password?
+       </a>
+</div>
+<button>
+       Sign in
+      </button>
+</form>
+<p class="fincop-register-link">Don't have an account? <button type="button" onclick="openRegistration()">Create Account</button></p>
+<p class="muted" style="text-align:center;margin-top:80px">
+      Developed by ERROR 404
+     </p>
+</div>
+</section>
+</div>
+<!-- POP-UP WINDOW -->
+<div class="modal-bg" id="forgot">
+<div aria-labelledby="forgot-title" aria-modal="true" class="modal" role="dialog"><div class="modal-head"><div class="reset-heading"><span aria-hidden="true" class="reset-lock-icon"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="11" rx="2" width="14" x="5" y="10"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path><circle cx="12" cy="15.5" r="1"></circle></svg></span><div><h2 id="forgot-title">Forgot Password?</h2><p class="reset-subtitle">Reset your account password</p></div></div><button aria-label="Close forgot password dialog" class="reset-close" onclick="closeForgot()" type="button"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"></path></svg></button></div><form id="forgot-reset-form" onsubmit="handleForgotReset(event)"><div class="modal-body"><p class="reset-help">Enter your registered email address and we'll send you a secure password reset link.</p><label for="reset-email">Email Address</label><div class="reset-input-wrap"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="m3 7 9 6 9-6"></path></svg><input autocomplete="email" id="reset-email" name="email" placeholder="name@mmpc.coop" required="" type="email"/></div></div><div class="modal-foot"><button class="reset-cancel" onclick="closeForgot()" type="button">Cancel</button><button class="reset-submit" type="submit"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"></path><path d="M22 2 11 13"></path></svg>Send reset link</button></div></form></div>
+</div>
+<div id="fincop-register" class="fincop-register-backdrop" role="presentation" onclick="if(event.target===this)closeRegistration()">
+  <section class="fincop-register-dialog" role="dialog" aria-modal="true" aria-labelledby="fincop-register-title">
+    <button type="button" class="fincop-register-close" aria-label="Close registration" onclick="closeRegistration()">&times;</button>
+    <div class="fincop-register-heading"><span class="fincop-register-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M20 8v6m-3-3h6"/></svg></span><div><h2 id="fincop-register-title">Create an Account</h2><p>Request access to the FINCOP system</p></div></div>
+    <form id="fincop-register-form" class="fincop-register-form" onsubmit="submitRegistration(event)">
+      <div class="fincop-register-field full"><label for="reg-name">Full Name</label><input id="reg-name" name="name" autocomplete="name" required maxlength="100" placeholder="Enter your full name"></div>
+      <div class="fincop-register-field full"><label for="reg-email">Email Address</label><input id="reg-email" name="email" type="email" autocomplete="email" required maxlength="180" placeholder="you@example.com"></div>
+      <div class="fincop-register-field full"><label for="reg-username">Username</label><input id="reg-username" name="username" autocomplete="username" required minlength="3" maxlength="40" pattern="[A-Za-z0-9._-]+" title="Letters, numbers, dots, underscores and hyphens only" placeholder="Choose a username"></div>
+      <div class="fincop-register-field full"><label for="reg-role">Role / Position</label><input id="reg-role" name="role" type="text" required maxlength="80" placeholder="Enter your role or position" autocomplete="organization-title"></div>
+      <div class="fincop-register-field"><label for="reg-password">Password</label><input id="reg-password" name="password" type="password" autocomplete="new-password" required minlength="10" placeholder="At least 10 characters"></div>
+      <div class="fincop-register-field"><label for="reg-confirm">Confirm Password</label><input id="reg-confirm" name="confirm" type="password" autocomplete="new-password" required minlength="10" placeholder="Repeat password"></div>
+      <div id="fincop-register-status" class="fincop-register-status" role="status" aria-live="polite"></div>
+      <div class="fincop-register-actions"><button class="fincop-register-cancel" type="button" onclick="closeRegistration()">Cancel</button><button class="fincop-register-submit" type="submit">Request Account</button></div>
+    </form>
+  </section>
+</div>
+<script src="./fincop-role-auth.js" defer></script><script src="./fincop-registration.js" defer></script><link rel="stylesheet" href="./fincop-role-auth.css">
+<!-- JAVASCRIPT FUNCTIONS -->
+<script>
+   function login(event){return fincopDemoLogin(event)}function openForgot(){document.getElementById('forgot').classList.add('show')}function closeForgot(){document.getElementById('forgot').classList.remove('show')}
+  </script>
+<script src="./formal-icons.js" type="module"></script><script>function handleForgotReset(event) { event.preventDefault(); alert('Password reset is not configured. Please contact your system administrator.'); closeForgot(); }</script><script src="./fincop-shared-preferences.js" defer></script>
+<script defer src="./fincop-polished-ui.js"></script><script defer src="./fincop-modern-controls.js"></script><script defer src="./fincop-connected-pages.js"></script><script src="./password-visibility-state-v3.js" defer></script>
+</body>
+</html>

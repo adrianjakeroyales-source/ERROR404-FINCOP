@@ -1,0 +1,32 @@
+/* FINCOP polished dialogs and actions — consistent across modules */
+:root{--fc-green:#096747;--fc-ink:#173d2e;--fc-line:#e2eee8;--fc-muted:#647b70}
+.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications){z-index:10000;background:rgba(9,31,24,.48);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) .modal{width:min(680px,100%);border:1px solid #e1eee7;border-radius:22px;box-shadow:0 28px 90px #071e1838;overflow:auto;max-height:min(90vh,860px);animation:fc-modal-in .22s ease both}
+@keyframes fc-modal-in{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:none}}
+.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) .modal-head{border:0;padding:25px 28px 14px;gap:15px;align-items:flex-start}
+.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) .modal-head h2{color:var(--fc-ink);font-size:21px;line-height:1.35;margin:0;font-weight:750}
+.fc-dialog-heading{display:flex;gap:14px;align-items:center;min-width:0}.fc-dialog-icon{width:46px;height:46px;border-radius:14px;background:#e5f5eb;color:#0c7951;display:grid;place-items:center;flex-shrink:0}.fc-dialog-icon svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.fc-dialog-heading p{font-size:13px;color:#718578;margin:4px 0 0}
+.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) .modal-head button.secondary{width:36px;height:36px;min-width:36px;padding:0!important;border:0!important;border-radius:11px;background:#f1f6f3!important;color:#4d6b5a!important;font-size:22px;line-height:1;display:grid;place-items:center;transition:background .2s,transform .2s}.modal-head button.secondary:hover{background:#e3eee7!important;transform:rotate(90deg)}
+.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) .modal-body{padding:20px 28px 25px}
+.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) .modal-foot{border:0;padding:16px 28px 25px;gap:12px;background:transparent}
+.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) .modal-foot button{min-height:44px;border-radius:11px;padding:10px 19px;font-size:13px;font-weight:700;transition:transform .18s,box-shadow .18s,background .18s}
+.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) .modal-foot button:hover{transform:translateY(-1px)}
+.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) .modal-foot button:not(.secondary){background:var(--fc-green);color:white;box-shadow:0 5px 12px #09674724}
+.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) .modal-foot button.secondary{background:#f4f8f5;color:#355e48;border:1px solid #d9e8df}
+.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) label{font-size:12px;font-weight:700;color:#345b48;display:block;margin:0 0 8px}
+.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) input:not([type=hidden]),.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) select,.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) textarea{width:100%;box-sizing:border-box;border:1px solid #d5e5db;border-radius:11px;background:#fff;min-height:44px;padding:11px 13px;color:#1b3c2d;font:inherit;transition:border-color .18s,box-shadow .18s}
+.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) textarea{min-height:100px;resize:vertical}
+.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) input:focus,.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) select:focus,.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) textarea:focus{outline:0;border-color:#159765;box-shadow:0 0 0 3px #16a36b20}
+.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) .form-row{gap:19px 17px}
+#reportModal .three-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0}
+#reportModal .three-columns>div{border:1px solid #e0ede5;background:#f6faf7;border-radius:14px;padding:16px 13px}
+#reportModal .three-columns small{display:block;color:#698375;font-size:12px;margin-bottom:7px}
+#reportModal .three-columns h2{font-size:22px;color:#086747;margin:0;white-space:nowrap}
+#reportModal .notice{border-radius:12px;padding:14px 16px;font-size:12px}
+#reportModal #reportTitle{font-size:22px;color:#173d2e;margin:8px 0}
+#userRows td:last-child button{display:inline-flex;align-items:center;gap:7px;border-radius:10px;background:#eaf6ee;color:#087247;border:1px solid #c8e8d3;font-weight:700;padding:9px 13px;transition:transform .2s,background .2s,box-shadow .2s}
+#userRows td:last-child button:hover{background:#d9f0e1;box-shadow:0 5px 12px #09674718;transform:translateY(-1px)}
+#userRows td:last-child button:before{content:'✎';font-size:15px}
+.fincop-review-overlay{background:rgba(9,31,24,.52)!important}.fincop-review-dialog{border:1px solid #e0ede5;padding:27px!important}.fincop-review-close{color:#355e48;background:#f0f6f2!important}.fincop-review-close:hover{background:#e1ede5!important}.fincop-review-info{margin:21px 0!important}.fincop-review-note:focus{outline:0;border-color:#159765;box-shadow:0 0 0 3px #16a36b20}.fincop-review-actions button:focus-visible{outline:3px solid #8bdab0;outline-offset:2px}
+@media(max-width:620px){.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) .modal-head{padding:20px 18px 10px}.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) .modal-body{padding:16px 18px 20px}.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) .modal-foot{padding:13px 18px 20px}.modal-bg:not(#logoutModal):not(#profileMenu):not(#notifications) .form-row{grid-template-columns:1fr}#reportModal .three-columns{grid-template-columns:1fr}.fc-dialog-heading p{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.modal-bg .modal,.fincop-review-dialog{animation:none!important}}

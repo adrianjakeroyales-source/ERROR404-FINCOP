@@ -1,0 +1,79 @@
+.um-shell.card{padding:24px!important;overflow:visible!important}
+.um-shell #um-accounts,.um-shell #account-requests{border:0!important;outline:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;margin:0!important;background:transparent!important}
+.um-shell .um-tabs{margin:0 0 22px!important;border:0!important;padding:0!important}
+.um-shell .um-panel h2{font-size:17px!important;margin:0!important;line-height:1.4!important}
+.um-shell .um-panel h2 svg,.um-shell .requests-tabs svg,.um-shell .um-tabs svg,#userModal .fc-dialog-icon{display:none!important}
+.um-shell .table-top{margin:0!important;padding:0!important;min-height:0!important}
+.um-shell .um-toolbar{margin:16px 0 20px!important;align-items:center!important;gap:12px!important}
+.um-shell .um-toolbar .fc-search-shell{width:240px!important;flex:0 1 240px!important;height:44px!important;margin:0!important;box-sizing:border-box}
+.um-shell .um-toolbar .fc-search-shell input{width:100%!important;max-width:none!important;height:42px!important;min-height:0!important;margin:0!important;box-sizing:border-box}
+.um-shell .um-toolbar select{height:44px!important;margin:0!important;box-sizing:border-box}
+.um-shell .um-table-scroll{border:0!important;border-radius:0!important;box-shadow:none!important}
+.um-shell .um-table-scroll table{width:100%;margin:0!important;border-collapse:collapse}
+.um-shell .um-footer{padding:0!important;margin:16px 0 0!important}
+#userRows .fincop-user-actions button::before,#userRows .fincop-user-actions button::after{content:none!important;display:none!important}
+#userRows .fincop-user-actions button{min-width:96px;height:40px;justify-content:center;margin:0!important;padding:8px 12px!important;box-shadow:none!important}
+#userRows .fincop-user-actions button svg{width:16px!important;height:16px!important;flex:none}
+.um-shell #account-requests .requests-heading{margin:0 0 16px!important}
+.um-shell #account-requests .request-count{background:transparent!important;color:#527064!important;padding:0!important;border:0!important;border-radius:0!important}
+.um-shell #account-requests .requests-tabs{border:0!important;box-shadow:none!important;padding:0!important;margin:0 0 16px!important;flex-wrap:wrap}
+.um-shell #account-requests .request-empty{border:0!important;border-radius:0!important;background:#f7faf8!important;padding:36px 16px!important}
+#userModal.modal-bg .modal{width:min(640px,calc(100vw - 32px))!important;max-height:90dvh!important;display:flex!important;flex-direction:column!important;overflow:hidden!important;padding:0!important;border-radius:16px!important}
+#userModal.modal-bg .modal-head{padding:22px 24px 16px!important;flex:none!important;margin:0!important;display:flex!important;justify-content:space-between!important}
+#userModal .fc-dialog-heading{gap:0!important}
+#userModal .modal form{display:flex!important;flex-direction:column!important;min-height:0!important;overflow:hidden!important;margin:0!important;padding:0!important}
+#userModal.modal-bg .modal-body{padding:4px 24px 16px!important;overflow-y:auto!important;min-height:0!important;max-height:none!important;flex:1 1 auto!important}
+#userModal .form-row{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px 16px!important;margin:0!important;padding:0!important}
+#userModal .form-row>div{min-width:0!important;margin:0!important;padding:0!important}
+#userModal .form-row label{display:block!important;margin:0 0 6px!important}
+#userModal .form-row input,#userModal .form-row select{width:100%!important;height:42px!important;min-height:42px!important;margin:0!important;box-sizing:border-box!important}
+#userModal #permission-details{margin:16px 0 0!important;padding:0!important;border:0!important}
+#userModal #permission-details summary{padding:12px 0!important;line-height:1.4!important}
+#userModal #permission-details p{margin:0 0 8px!important;font-size:12px!important;line-height:1.5!important}
+#userModal #edit-permissions{display:block!important;padding:0!important;margin:0!important;border:0!important;background:none!important}
+#userModal #edit-permissions label{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:space-between!important;gap:16px!important;padding:8px 0!important;margin:0!important;min-height:36px!important;height:auto!important;border-bottom:1px solid #edf2ee!important;box-sizing:border-box!important}
+#userModal #edit-permissions label:last-child{border:0!important}
+#userModal #edit-permissions input[type=checkbox]{appearance:none!important;display:block!important;position:relative!important;flex:0 0 36px!important;width:36px!important;min-width:36px!important;max-width:36px!important;height:20px!important;min-height:20px!important;max-height:20px!important;padding:0!important;margin:0!important;border:0!important;border-radius:20px!important;background:#cbd5d1!important;box-shadow:none!important;transform:none!important;box-sizing:border-box!important}
+#userModal #edit-permissions input[type=checkbox]:checked{background:#087f4b!important}
+#userModal #edit-permissions input[type=checkbox]::before{content:''!important;display:block!important;position:absolute!important;left:3px!important;top:3px!important;width:14px!important;height:14px!important;border-radius:50%!important;background:#fff!important;transform:none!important}
+#userModal #edit-permissions input[type=checkbox]:checked::before{transform:translateX(16px)!important}
+#userModal #edit-permissions input[type=checkbox]:focus-visible{outline:2px solid #087f4b!important;outline-offset:3px!important}
+#userModal #edit-permissions input:disabled{opacity:.65!important;cursor:not-allowed!important}
+#userModal.modal-bg .modal-foot{display:flex!important;flex:none!important;gap:12px!important;padding:16px 24px 22px!important;margin:0!important;background:#fff!important;border-top:1px solid #edf2ee!important}
+#userModal .modal-foot button{flex:1!important;min-width:0!important;height:44px!important;margin:0!important;justify-content:center!important}
+@media(max-width:600px){.um-shell.card{padding:16px!important}#userModal .form-row{grid-template-columns:1fr!important}#userModal.modal-bg .modal-body{padding:4px 16px 12px!important}#userModal.modal-bg .modal-head,#userModal.modal-bg .modal-foot{padding:16px!important}}
+/* Compact outline icons, scoped to User Management. */
+.um-shell .um-line-icon,#userModal .um-line-icon{display:inline-block!important;width:16px!important;height:16px!important;flex:0 0 16px;vertical-align:middle;stroke:currentColor;fill:none;margin:0!important}
+.um-shell .um-tabs button,.um-shell .requests-tabs button,.um-shell .request-actions button{display:inline-flex!important;align-items:center!important;justify-content:center;gap:8px!important}
+.um-shell .um-tabs button::before,.um-shell .requests-tabs button::before,.um-shell .request-actions button::before{content:none!important;display:none!important}
+.um-shell .um-tabs{border-bottom:1px solid #e5eee8!important;padding-bottom:14px!important}
+.um-shell .um-table-scroll th{background:#f2f7f4!important;padding:13px 14px!important}
+.um-shell .um-table-scroll td{padding:14px!important}
+.um-shell .um-table-scroll tbody tr:hover{background:#f8fbf9}
+.um-shell .request-empty{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:12px;border-radius:8px!important;color:#63796e}
+.um-shell .request-empty .um-line-icon{width:28px!important;height:28px!important;color:#659481}
+#userModal #permission-details summary{display:flex!important;align-items:center;gap:8px;color:#087f4b;font-weight:600;cursor:pointer;border-top:1px solid #e5eee8}
+#userModal #permission-details summary::after{content:'⌄';margin-left:auto;font-size:18px}
+#userModal #permission-details[open] summary::after{transform:rotate(180deg)}
+#userModal #edit-permissions label>span{display:flex!important;align-items:center;gap:10px;flex:1;min-width:0;font-weight:500}
+#userModal #edit-permissions input{order:3}
+#userModal .form-row label{font-weight:600;color:#34594a}
+#userModal .modal-head h2{font-size:20px!important}
+/* Request tabs match the standard module navigation. */
+.um-shell #account-requests .requests-tabs button{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;min-height:42px!important;padding:10px 16px!important;border:0!important;border-radius:8px!important;background:#fff!important;color:#64748b!important;box-shadow:none!important;font-weight:600!important;white-space:nowrap;transition:background .15s,color .15s}
+.um-shell #account-requests .requests-tabs button.active,.um-shell #account-requests .requests-tabs button:hover{background:#e5f2ea!important;color:#087f4b!important}
+.um-shell #account-requests .requests-tabs button:focus-visible{outline:2px solid #087f4b!important;outline-offset:2px}
+.um-shell #account-requests .requests-tabs button svg.um-line-icon{display:inline-block!important;width:16px!important;height:16px!important;flex:none!important}
+.um-shell #account-requests .requests-tabs button::after{content:none!important}
+#userModal #permission-details svg,#userModal #permission-details .um-line-icon{display:none!important}
+#userModal #permission-details summary{list-style:none!important}
+#userModal #permission-details summary::-webkit-details-marker{display:none!important}
+#userModal #edit-permissions label>span{display:block!important;font-weight:500;flex:1}
+#userModal #edit-permissions label::before,#userModal #edit-permissions label::after{content:none!important;display:none!important}
+
+/* Main tabs retain their outline icons; permissions are always visible. */
+.um-shell .um-tabs button svg.um-line-icon{display:inline-block!important;width:16px!important;height:16px!important;flex:0 0 16px!important}
+.um-shell .um-tabs button{min-height:42px!important;gap:8px!important}
+.um-shell .um-tabs button:hover{background:#e5f2ea!important;color:#087f4b!important}
+#userModal #permission-heading{font-size:15px!important;font-weight:600;color:#087f4b;margin:0 0 8px!important;padding:0!important;border-top:0!important;line-height:1.4}
+#userModal #permission-heading::before,#userModal #permission-heading::after{content:none!important;display:none!important}

@@ -1,0 +1,4 @@
+This version REMOVES all added 'Connected financial records' panels, extra charts, and duplicate tables. It retains original FINCOP layout.
+Existing monthly Financial Workspace input -> existing Dashboard KPI and SVG trend, Financial Analysis ratio cards, and Reports CSV export.
+Other original visuals and inputs are NOT yet all synchronized. Expense Review, Financial Information, and Engagement Plan retain independent data models.
+Browser localStorage is not a shared multi-user database.
